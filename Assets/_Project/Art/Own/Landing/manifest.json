@@ -1,0 +1,42 @@
+{
+ "Own_Prop_LandingShed": {
+  "name": "Own_Prop_LandingShed",
+  "tris": 4422,
+  "size_m": [
+   18.176,
+   8.712,
+   6.955
+  ],
+  "materials": [
+   "Rust",
+   "WoodDark",
+   "DeadWood",
+   "Wood",
+   "Rock",
+   "Scrub",
+   "Metal",
+   "Olive",
+   "RedPaint",
+   "Burlap",
+   "Lamp",
+   "Bark",
+   "Rope"
+  ]
+ },
+ "Own_Prop_LandingLamp": {
+  "name": "Own_Prop_LandingLamp",
+  "tris": 274,
+  "size_m": [
+   1.07,
+   0.7,
+   2.648
+  ],
+  "materials": [
+   "WoodDark",
+   "Rock",
+   "Metal",
+   "Lamp",
+   "Rope"
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "Own_Env_Heliconia_01": {
+  "name": "Own_Env_Heliconia_01",
+  "tris": 224,
+  "size_m": [
+   1.586,
+   1.472,
+   1.296
+  ],
+  "materials": [
+   "Bark",
+   "Leaf"
+  ]
+ },
+ "Own_Env_Heliconia_02": {
+  "name": "Own_Env_Heliconia_02",
+  "tris": 160,
+  "size_m": [
+   1.652,
+   1.965,
+   1.654
+  ],
+  "materials": [
+   "Bark",
+   "Leaf"
+  ]
+ },
+ "Own_Env_PalmSapling_01": {
+  "name": "Own_Env_PalmSapling_01",
+  "tris": 208,
+  "size_m": [
+   2.345,
+   2.361,
+   0.817
+  ],
+  "materials": [
+   "Bark",
+   "Leaf"
+  ]
+ },
+ "Own_Env_Rosette_01": {
+  "name": "Own_Env_Rosette_01",
+  "tris": 256,
+  "size_m": [
+   0.96,
+   1.054,
+   0.672
+  ],
+  "materials": [
+   "Leaf"
+  ]
+ },
+ "Own_Env_CaneShrub_01": {
+  "name": "Own_Env_CaneShrub_01",
+  "tris": 396,
+  "size_m": [
+   1.501,
+   1.442,
+   1.446
+  ],
+  "materials": [
+   "Bark",
+   "Leaf"
+  ]
+ },
+ "Own_Env_FernArch_01": {
+  "name": "Own_Env_FernArch_01",
+  "tris": 220,
+  "size_m": [
+   2.343,
+   1.792,
+   0.377
+  ],
+  "materials": [
+   "Leaf"
+  ]
+ }
+}

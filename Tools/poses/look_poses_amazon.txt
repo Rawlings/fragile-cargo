@@ -1,0 +1,41 @@
+# real-game tour poses: name x y z yawDeg pitchDeg  (yaw 0 = +z, 90 = +x)
+t01_basecamp 913.2 33.4 1406.3 235 12   # the real spawn view: player 3.6 m behind-left of the trailer, looking along the track (rig at 900,1400 yaw 235)
+t02_basecamp_wide 925 40 1421 235 16
+t03_track_start 846 38 1364 215 6
+t04_ridge_view 700 125 940 160 12
+t05_gorge_bridge crossing0 22 3.0 0 8
+t05b_gorge_bridge_high crossing0 30 9 4 14
+t06_village 495 70 650 190 16
+t07_creek 185 30 525 175 10
+t08_sawmill 400 62 195 190 8
+t09_river_camp -380 36 55 150 8
+t10_harbour 0 12 -30 180 12
+t11_overview 760 260 1460 205 30
+t13_free_hold crossing0 5 1.7 0 14
+t14_free_laid crossing0 12 3.5 5 10
+# challenge stills: arcS back up side pitch (approach, in the pile, from the car's seat height)
+c01_logjam_approach arc2730 40 4 0 10
+c02_logjam_car arc2730 -12 2.2 0 6
+c03_logjam_side arc2730 -30 5 6 18
+c04_slalom_approach arc3470 30 3 0 8
+c05_slalom_car arc3470 -6 2.2 0 6
+c06_slalom_side arc3470 -30 5 6 18
+
+
+t01b_hint_ahead 905 33.5 1407 235 6
+t01c_ridge_tower 905 33.5 1407 222 -6
+t01d_early_hop_far 905 33.5 1407 249 2
+t01e_early_hop_near 738 33 1333 272 14
+t01f_gantry_from_camp 905 36 1407 240 2
+t01g_ridge_tower_near 650 95 1000 309 -12
+t01h_ridge_tower_above_canopy 905 70 1407 222 -2
+t05c_gorge_gap_chase crossing0 15 2.4 0 6   # driver/chase height ~15 m back from the deck centre (the gap is the middle 3 m): the gap must read at a glance
+t_sign_40m crossing0 40 3.2 0 7
+# river ride poses: name x y z yaw pitch   |   name raftX dx dy dz yaw pitch (raft cast off at river-ride x, "_rig" = rig on deck, "_late" = wait longer)
+r01_dock_raft 12 6 -42 215 14
+r02_run_rig raft30_rig -17 7 -10 58 14
+r03_snag raft38_rig -12 6 -14 40 12
+r04_rapid raft77_rig -14 6 -13 47 14
+r05_whirl raft104_rig -13 8 -7 62 18
+r06_landing raft138_rig_late -13 7 -8 60 14
+r07_aerial raft60_rig -22 50 -6 80 62

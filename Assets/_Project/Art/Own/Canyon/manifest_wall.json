@@ -1,0 +1,134 @@
+{
+ "Own_CanyonWall_A": {
+  "name": "Own_CanyonWall_A",
+  "tris": 17088,
+  "size_m": [
+   48.0,
+   28.407,
+   52.138
+  ],
+  "materials": [
+   "RedRock",
+   "RedRockDark",
+   "RedRockPale",
+   "RedRockCream",
+   "RedRockMaroon",
+   "RedRockVarnish",
+   "RedRockCave"
+  ]
+ },
+ "Own_CanyonWall_B": {
+  "name": "Own_CanyonWall_B",
+  "tris": 20928,
+  "size_m": [
+   48.0,
+   30.374,
+   64.382
+  ],
+  "materials": [
+   "RedRock",
+   "RedRockDark",
+   "RedRockPale",
+   "RedRockCream",
+   "RedRockMaroon",
+   "RedRockVarnish",
+   "RedRockCave"
+  ]
+ },
+ "Own_CanyonWall_C": {
+  "name": "Own_CanyonWall_C",
+  "tris": 13824,
+  "size_m": [
+   48.0,
+   29.119,
+   42.636
+  ],
+  "materials": [
+   "RedRock",
+   "RedRockDark",
+   "RedRockPale",
+   "RedRockCream",
+   "RedRockMaroon",
+   "RedRockVarnish",
+   "RedRockCave"
+  ]
+ },
+ "Own_CanyonWall_D": {
+  "name": "Own_CanyonWall_D",
+  "tris": 23424,
+  "size_m": [
+   48.0,
+   31.14,
+   72.258
+  ],
+  "materials": [
+   "RedRock",
+   "RedRockDark",
+   "RedRockPale",
+   "RedRockCream",
+   "RedRockMaroon",
+   "RedRockVarnish",
+   "RedRockCave"
+  ]
+ },
+ "Own_CanyonWall_E": {
+  "name": "Own_CanyonWall_E",
+  "tris": 19008,
+  "size_m": [
+   48.0,
+   35.878,
+   57.877
+  ],
+  "materials": [
+   "RedRock",
+   "RedRockDark",
+   "RedRockPale",
+   "RedRockCream",
+   "RedRockMaroon",
+   "RedRockVarnish",
+   "RedRockCave"
+  ]
+ },
+ "Own_CanyonScree_A": {
+  "name": "Own_CanyonScree_A",
+  "tris": 5776,
+  "size_m": [
+   14.0,
+   9.368,
+   4.694
+  ],
+  "materials": [
+   "BoulderRed",
+   "BoulderDark",
+   "BoulderPale"
+  ]
+ },
+ "Own_CanyonScree_B": {
+  "name": "Own_CanyonScree_B",
+  "tris": 8336,
+  "size_m": [
+   20.0,
+   11.469,
+   6.739
+  ],
+  "materials": [
+   "BoulderRed",
+   "BoulderDark",
+   "BoulderPale"
+  ]
+ },
+ "Own_CanyonScree_C": {
+  "name": "Own_CanyonScree_C",
+  "tris": 4016,
+  "size_m": [
+   10.0,
+   7.005,
+   3.877
+  ],
+  "materials": [
+   "BoulderRed",
+   "BoulderDark",
+   "BoulderPale"
+  ]
+ }
+}

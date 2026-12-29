@@ -1,0 +1,73 @@
+# Fragile Cargo git attributes
+# Policy: Git LFS holds BINARY art/audio/video only. Unity text assets (.unity .prefab
+# .asset .mat .shadergraph .meta) stay plain text so diffs and UnityYAMLMerge work.
+# See Docs/DECISIONS.md (D-003). If git-lfs is not installed these rules are inert:
+# git only applies filter=lfs once `git lfs install` has configured the filter.
+
+* text=auto
+
+# ---- Code / config: always LF ----
+*.cs        text eol=lf diff=csharp
+*.asmdef    text eol=lf
+*.asmref    text eol=lf
+*.json      text eol=lf
+*.md        text eol=lf
+*.py        text eol=lf
+*.sh        text eol=lf
+*.shader    text eol=lf
+*.cginc     text eol=lf
+*.hlsl      text eol=lf
+*.uss       text eol=lf
+*.uxml      text eol=lf
+
+# ---- Unity YAML (text, merge with UnityYAMLMerge; run Tools/setup.py to register the driver) ----
+*.unity       text eol=lf merge=unityyamlmerge linguist-generated
+*.prefab      text eol=lf merge=unityyamlmerge linguist-generated
+*.asset       text eol=lf merge=unityyamlmerge linguist-generated
+*.mat         text eol=lf merge=unityyamlmerge linguist-generated
+*.anim        text eol=lf merge=unityyamlmerge linguist-generated
+*.controller  text eol=lf merge=unityyamlmerge linguist-generated
+*.physicMaterial text eol=lf merge=unityyamlmerge linguist-generated
+*.meta        text eol=lf merge=unityyamlmerge linguist-generated
+*.shadergraph text eol=lf
+*.shadersubgraph text eol=lf
+*.inputactions text eol=lf
+
+# ---- Binary-serialised .asset files that are large and unmergeable ----
+LightingData.asset  filter=lfs diff=lfs merge=lfs -text lockable
+NavMesh*.asset      filter=lfs diff=lfs merge=lfs -text lockable
+*Terrain*.asset     filter=lfs diff=lfs merge=lfs -text lockable
+ReflectionProbe-*.exr filter=lfs diff=lfs merge=lfs -text
+
+# ---- 3D models ----
+*.fbx   filter=lfs diff=lfs merge=lfs -text lockable
+*.blend filter=lfs diff=lfs merge=lfs -text lockable
+*.glb   filter=lfs diff=lfs merge=lfs -text lockable
+*.obj   filter=lfs diff=lfs merge=lfs -text lockable
+*.usdc  filter=lfs diff=lfs merge=lfs -text lockable
+
+# ---- Textures ----
+*.png   filter=lfs diff=lfs merge=lfs -text
+*.jpg   filter=lfs diff=lfs merge=lfs -text
+*.jpeg  filter=lfs diff=lfs merge=lfs -text
+*.tga   filter=lfs diff=lfs merge=lfs -text
+*.tif   filter=lfs diff=lfs merge=lfs -text
+*.tiff  filter=lfs diff=lfs merge=lfs -text
+*.psd   filter=lfs diff=lfs merge=lfs -text lockable
+*.exr   filter=lfs diff=lfs merge=lfs -text
+*.hdr   filter=lfs diff=lfs merge=lfs -text
+
+# ---- Audio / video ----
+*.wav   filter=lfs diff=lfs merge=lfs -text
+*.ogg   filter=lfs diff=lfs merge=lfs -text
+*.mp3   filter=lfs diff=lfs merge=lfs -text
+*.flac  filter=lfs diff=lfs merge=lfs -text
+*.mp4   filter=lfs diff=lfs merge=lfs -text
+*.mov   filter=lfs diff=lfs merge=lfs -text
+
+# ---- Never LFS: engine configuration must stay diffable ----
+/ProjectSettings/** -filter -diff -merge text eol=lf
+/Packages/**        -filter -diff -merge text eol=lf
+
+# README screenshots: plain git, so they render on GitHub and in forks without LFS
+Docs/media/** -filter -diff -merge -text

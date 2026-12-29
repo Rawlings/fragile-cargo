@@ -1,0 +1,31 @@
+{
+ "walk_speed": 1.5120967741935485,
+ "walk_frames": 32,
+ "fps": 30,
+ "clips": {
+  "Walk": {
+   "frames": 32,
+   "loop": true
+  },
+  "Idle": {
+   "frames": 120,
+   "loop": true
+  },
+  "Eat": {
+   "frames": 150,
+   "loop": false
+  },
+  "KneelDown": {
+   "frames": 60,
+   "loop": false
+  },
+  "KneelIdle": {
+   "frames": 90,
+   "loop": true
+  },
+  "KneelUp": {
+   "frames": 60,
+   "loop": false
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 Tools/unity_compile_check.py:*)",
+      "Bash(python3 Tools/unity_test.py:*)",
+      "Bash(python3 Tools/setup.py --check)",
+      "Bash(python3 Tools/fetch_cc0_assets.py search:*)",
+      "Bash(python3 Tools/fetch_cc0_assets.py ledger)",
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Bash(git push --force:*)"
+    ]
+  },
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR\"/Tools/director_gate.py",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

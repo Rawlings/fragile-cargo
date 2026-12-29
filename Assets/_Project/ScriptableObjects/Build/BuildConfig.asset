@@ -1,0 +1,396 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c5a72a3834df4d9c84dbaf09ca2a07f, type: 3}
+  m_Name: BuildConfig
+  m_EditorClassIdentifier: FragileCargo.Core::FragileCargo.Core.Build.BuildConfig
+  Version: 6
+  Pieces:
+  - Kind: 0
+    Name: Plank Bridge
+    Blurb: Boards across a gap, lashed with rope. Wobbles. Do not park a tractor
+      on it.
+    Cost:
+    - ItemId: Plank
+      Count: 8
+    - ItemId: Rope
+      Count: 2
+    - ItemId: Nails & Bolts
+      Count: 2
+    Hp: 100
+    LoadLimit: 26000
+    OverloadDamagePerSecond: 45
+    ImpactDamagePerNs: 0.004
+    ImpactFreeNs: 6000
+    MaxSpan: 8
+    MinSpan: 1.5
+    Bearing: 1
+    Width: 2.8
+    VariantAngles: []
+    CostReferenceLength: 8
+    FreeThickness: 0.07
+  - Kind: 1
+    Name: Log Bridge
+    Blurb: Fat logs lashed together. Spans the gorge (the longer, the weaker). Sways
+      when loaded.
+    Cost:
+    - ItemId: Log
+      Count: 6
+    - ItemId: Rope
+      Count: 3
+    - ItemId: Nails & Bolts
+      Count: 2
+    Hp: 200
+    LoadLimit: 70000
+    OverloadDamagePerSecond: 60
+    ImpactDamagePerNs: 0.012
+    ImpactFreeNs: 12000
+    MaxSpan: 30
+    MinSpan: 1.5
+    Bearing: 1.2
+    Width: 3.2
+    VariantAngles: []
+    CostReferenceLength: 10
+    FreeThickness: 0.07
+  - Kind: 2
+    Name: Jump Ramp
+    Blurb: A wooden ramp. V changes the angle. Mind the landing.
+    Cost:
+    - ItemId: Plank
+      Count: 6
+    - ItemId: Log
+      Count: 2
+    - ItemId: Nails & Bolts
+      Count: 2
+    Hp: 160
+    LoadLimit: 60000
+    OverloadDamagePerSecond: 40
+    ImpactDamagePerNs: 0.004
+    ImpactFreeNs: 14000
+    MaxSpan: 5.5
+    MinSpan: 1.5
+    Bearing: 1
+    Width: 2.8
+    VariantAngles:
+    - 12
+    - 20
+    - 28
+    CostReferenceLength: 6
+    FreeThickness: 0.07
+  - Kind: 3
+    Name: Big Jump
+    Blurb: A long ramp with a tyre-padded crest. Launch it.
+    Cost:
+    - ItemId: Plank
+      Count: 6
+    - ItemId: Log
+      Count: 4
+    - ItemId: Tyre
+      Count: 4
+    - ItemId: Nails & Bolts
+      Count: 3
+    Hp: 220
+    LoadLimit: 70000
+    OverloadDamagePerSecond: 40
+    ImpactDamagePerNs: 0.004
+    ImpactFreeNs: 16000
+    MaxSpan: 7
+    MinSpan: 1.5
+    Bearing: 1
+    Width: 3.2
+    VariantAngles: []
+    CostReferenceLength: 6
+    FreeThickness: 0.07
+  - Kind: 4
+    Name: Scaffold Stairs
+    Blurb: Climb onto the trailer, the roof, or that ledge you should not be on.
+    Cost:
+    - ItemId: Plank
+      Count: 6
+    - ItemId: Log
+      Count: 3
+    - ItemId: Nails & Bolts
+      Count: 2
+    Hp: 140
+    LoadLimit: 40000
+    OverloadDamagePerSecond: 40
+    ImpactDamagePerNs: 0.004
+    ImpactFreeNs: 6000
+    MaxSpan: 4.2
+    MinSpan: 1.5
+    Bearing: 1
+    Width: 1.6
+    VariantAngles: []
+    CostReferenceLength: 6
+    FreeThickness: 0.07
+  - Kind: 5
+    Name: Barrel Stack
+    Blurb: A pyramid of barrels. A platform until someone sneezes.
+    Cost:
+    - ItemId: Barrel
+      Count: 6
+    - ItemId: Rope
+      Count: 1
+    Hp: 60
+    LoadLimit: 12000
+    OverloadDamagePerSecond: 30
+    ImpactDamagePerNs: 0.01
+    ImpactFreeNs: 2500
+    MaxSpan: 2.2
+    MinSpan: 1.5
+    Bearing: 1
+    Width: 2.2
+    VariantAngles: []
+    CostReferenceLength: 6
+    FreeThickness: 0.07
+  - Kind: 6
+    Name: Seesaw
+    Blurb: A plank on a barrel. Drive on one end and see what happens.
+    Cost:
+    - ItemId: Long Plank
+      Count: 1
+    - ItemId: Barrel
+      Count: 1
+    - ItemId: Nails & Bolts
+      Count: 1
+    Hp: 120
+    LoadLimit: 40000
+    OverloadDamagePerSecond: 40
+    ImpactDamagePerNs: 0.004
+    ImpactFreeNs: 6000
+    MaxSpan: 5
+    MinSpan: 1.5
+    Bearing: 1
+    Width: 1.8
+    VariantAngles: []
+    CostReferenceLength: 6
+    FreeThickness: 0.07
+  Gorge:
+    Kind: 7
+    Name: Old Suspension Bridge
+    Blurb: Rope and rot. Creaks. Do not stop in the middle.
+    Cost: []
+    Hp: 150
+    LoadLimit: 34000
+    OverloadDamagePerSecond: 70
+    ImpactDamagePerNs: 0.006
+    ImpactFreeNs: 14000
+    MaxSpan: 32
+    MinSpan: 1.5
+    Bearing: 1
+    Width: 5.5
+    VariantAngles: []
+    CostReferenceLength: 32
+    FreeThickness: 0.07
+  FreePieces:
+  - Kind: 8
+    Name: Plank
+    ItemId: Plank
+    ItemCount: 1
+    Length: 3
+    Width: 0.45
+    Thickness: 0.07
+    Height: 0.5
+    Density: 600
+    MassKg: 0
+    BendCapacity: 5500
+    Friction: 0.7
+    Bounce: 0
+    LaunchSpeed: 0
+    Round: 0
+    LinearDamping: 0.6
+    AngularDamping: 3
+    MaxDepenetrationSpeed: 1
+    SeatMinUp: 0.85
+    SeatMaxSpeed: 0.15
+    SeatDelay: 0.5
+    WakeImpulse: 3500
+    LeadInLength: 0.8
+  - Kind: 9
+    Name: Long Plank
+    ItemId: Long Plank
+    ItemCount: 1
+    Length: 8
+    Width: 0.6
+    Thickness: 0.1
+    Height: 0.5
+    Density: 600
+    MassKg: 0
+    BendCapacity: 80000
+    Friction: 0.7
+    Bounce: 0
+    LaunchSpeed: 0
+    Round: 0
+    LinearDamping: 0.6
+    AngularDamping: 3
+    MaxDepenetrationSpeed: 1
+    SeatMinUp: 0.85
+    SeatMaxSpeed: 0.15
+    SeatDelay: 0.5
+    WakeImpulse: 3500
+    LeadInLength: 0.8
+  - Kind: 10
+    Name: Log
+    ItemId: Log
+    ItemCount: 1
+    Length: 4.5
+    Width: 0.55
+    Thickness: 0.55
+    Height: 0.5
+    Density: 600
+    MassKg: 0
+    BendCapacity: 26000
+    Friction: 0.8
+    Bounce: 0
+    LaunchSpeed: 0
+    Round: 1
+    LinearDamping: 0.6
+    AngularDamping: 3
+    MaxDepenetrationSpeed: 1
+    SeatMinUp: 0.85
+    SeatMaxSpeed: 0.15
+    SeatDelay: 0.5
+    WakeImpulse: 3500
+    LeadInLength: 0.8
+  - Kind: 11
+    Name: Ramp
+    ItemId: Plank
+    ItemCount: 4
+    Length: 3.2
+    Width: 1.9
+    Thickness: 0.06
+    Height: 0.85
+    Density: 600
+    MassKg: 380
+    BendCapacity: 0
+    Friction: 0.9
+    Bounce: 0
+    LaunchSpeed: 0
+    Round: 0
+    LinearDamping: 0.6
+    AngularDamping: 3
+    MaxDepenetrationSpeed: 1
+    SeatMinUp: 0.85
+    SeatMaxSpeed: 0.15
+    SeatDelay: 0.5
+    WakeImpulse: 3500
+    LeadInLength: 0.8
+  - Kind: 12
+    Name: Barrel
+    ItemId: Barrel
+    ItemCount: 1
+    Length: 0.62
+    Width: 0.62
+    Thickness: 0.06
+    Height: 0.9
+    Density: 600
+    MassKg: 45
+    BendCapacity: 0
+    Friction: 0.6
+    Bounce: 0.1
+    LaunchSpeed: 0
+    Round: 0
+    LinearDamping: 0.6
+    AngularDamping: 3
+    MaxDepenetrationSpeed: 1
+    SeatMinUp: 0.85
+    SeatMaxSpeed: 0.15
+    SeatDelay: 0.5
+    WakeImpulse: 3500
+    LeadInLength: 0.8
+  - Kind: 13
+    Name: Tyre
+    ItemId: Tyre
+    ItemCount: 1
+    Length: 0.78
+    Width: 0.78
+    Thickness: 0.06
+    Height: 0.3
+    Density: 600
+    MassKg: 14
+    BendCapacity: 0
+    Friction: 1.1
+    Bounce: 0.6
+    LaunchSpeed: 0
+    Round: 0
+    LinearDamping: 0.6
+    AngularDamping: 3
+    MaxDepenetrationSpeed: 1
+    SeatMinUp: 0.85
+    SeatMaxSpeed: 0.15
+    SeatDelay: 0.5
+    WakeImpulse: 3500
+    LeadInLength: 0.8
+  - Kind: 14
+    Name: Spring
+    ItemId: Spring
+    ItemCount: 1
+    Length: 1.5
+    Width: 1.5
+    Thickness: 0.06
+    Height: 0.4
+    Density: 600
+    MassKg: 90
+    BendCapacity: 0
+    Friction: 0.9
+    Bounce: 0
+    LaunchSpeed: 9
+    Round: 0
+    LinearDamping: 0.6
+    AngularDamping: 3
+    MaxDepenetrationSpeed: 1
+    SeatMinUp: 0.85
+    SeatMaxSpeed: 0.15
+    SeatDelay: 0.5
+    WakeImpulse: 3500
+    LeadInLength: 0.8
+  - Kind: 15
+    Name: Tarp
+    ItemId: Tarp
+    ItemCount: 1
+    Length: 3
+    Width: 2.4
+    Thickness: 0.03
+    Height: 0.5
+    Density: 600
+    MassKg: 4
+    BendCapacity: 0
+    Friction: 0.04
+    Bounce: 0
+    LaunchSpeed: 0
+    Round: 0
+    LinearDamping: 0.6
+    AngularDamping: 3
+    MaxDepenetrationSpeed: 1
+    SeatMinUp: 0.85
+    SeatMaxSpeed: 0.15
+    SeatDelay: 0.5
+    WakeImpulse: 3500
+    LeadInLength: 0.8
+  FreeReach: 20
+  FreeAimRange: 30
+  FreeMouseRotate: 0.35
+  TurnRepeatDelay: 0.35
+  TurnRepeatRate: 8
+  FreeCarryMin: 1.2
+  FreeCarryMax: 7
+  FreeRotateSpeed: 90
+  TowSlack: 2.5
+  TowStiffness: 2200
+  TowMaxForce: 14000
+  PlaceReach: 18
+  RefundFraction: 0.5
+  PlaceCooldown: 0.35
+  DeconstructHoldSeconds: 0.8
+  DeconstructReach: 5
+  MaxPieces: 24
+  DebrisSeconds: 12
+  MaxFootprintRelief: 1.2

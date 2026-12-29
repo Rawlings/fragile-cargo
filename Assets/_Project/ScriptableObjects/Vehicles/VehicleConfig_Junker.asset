@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6331b1a6dbc9e49ada037c438ce4802d, type: 3}
+  m_Name: VehicleConfig_Junker
+  m_EditorClassIdentifier: FragileCargo.VehiclePhysics::FragileCargo.VehiclePhysics.VehicleConfig
+  Mass: 2200
+  CenterOfMassOffset: {x: 0, y: 0.05, z: 0}
+  InertiaMultiplier: {x: 1.8, y: 1.5, z: 4}
+  AngularDamping: 0.3
+  MaxAngularVelocity: 10
+  DragCoefficient: 0.45
+  WheelRadius: 0.45
+  SuspensionRestLength: 0.4
+  SuspensionTravel: 0.3
+  SpringStiffness: 54000
+  SpringDamping: 6400
+  BumpStopLength: 0.06
+  BumpStopStiffnessMultiplier: 4
+  AntiRollStiffness: 21000
+  MaxDriveForce: 9000
+  TopSpeed: 15
+  TorquePlateau: 0.15
+  ReverseTopSpeed: 6
+  BrakeForce: 26000
+  HandbrakeForce: 12500
+  RollingResistance: 0.015
+  SteerAngleLowSpeed: 32
+  SteerAngleHighSpeed: 4
+  SteerHighSpeedReference: 24
+  SteerRate: 180
+  MaxLateralAccel: 8
+  Downforce: 20
+  RollAssistTorque: 22000
+  RollAssistDamping: 5200
+  AirLevelTorque: 3800
+  AllWheelDrive: 1
+  MaxWheelLoadG: 12
+  SlopeDriveBoost: 1.3
+  GroundStick: 0.35
+  AirGravityExtra: 3.5
+  AirHorizontalDrag: 1.5
+  SlideGripFloor: 0.7
+  TumbleDamping: 3
+  SkidPlateHeight: 0.8
+  SkidTipClearance: 0.42
+  SkidFrontZ: 2.68
+  SkidRearZ: -2.97
+  SkidRun: 1.15
+  StepAssistHeight: 0.5
+  StepAssistAccel: 30
+  AutoRightSeconds: 0.6
+  AutoUnstickSeconds: 0
+  BlockedTicks: 0
+  UnstickHopUp: 4.2
+  StepAssistMaxSpeed: 5
+  StuckSpeed: 1
+  FrontGrip: 1.1
+  RearGrip: 1
+  LateralResponse: 0.6
+  HandbrakeGripMultiplier: 0.45
+  TractionPointBlend: 0.7

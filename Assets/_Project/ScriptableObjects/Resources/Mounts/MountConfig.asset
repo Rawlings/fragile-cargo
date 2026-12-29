@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef2512c2b257f42d5bca2c060aaee07d, type: 3}
+  m_Name: MountConfig
+  m_EditorClassIdentifier: FragileCargo.Core::FragileCargo.Core.Mounts.MountConfig
+  RoofBoxSlots: 20
+  StockRange: 20
+  StockAngle: 58
+  StockIntensity: 30
+  BarRange: 70
+  BarAngle: 105
+  BarIntensity: 260
+  ChainsMudGrip: 0.85
+  ChainsMudDrag: 0.35
+  MudKitMudDrag: 0.5
+  Tuning:
+    WinchForce: 38000
+    WinchRange: 32
+    WinchStopDistance: 3.6
+    WinchCone: 70
+    WinchRiderReach: 16
+    WinchTwang: 0.18
+    BullBarDamageFactor: 0.35
+    BullBarMaxSpeed: 8
+    BullBarFrontalCos: 0.6
+    BullBarWindow: 0.6
+    StockWadeDepth: 3
+    SnorkelWadeBonus: 1.1
+    WadeFade: 0.6
+    WadeMinPower: 0.15
+    BeaconSpinDegPerSec: 220
+    SpotRange: 85
+    SpotAngle: 22
+    SpotIntensity: 420
+    SpotPanDegrees: 38
+  PickupReach: 3.2
+  BusRange: 45

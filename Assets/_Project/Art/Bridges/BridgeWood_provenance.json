@@ -1,0 +1,67 @@
+{
+  "name": "Wood Planks Grey",
+  "license": "CC0-1.0",
+  "authors": [
+    "Rob Tuytel"
+  ],
+  "source_page": "https://polyhaven.com/a/wood_planks_grey",
+  "kind": "texture",
+  "resolution": "1k",
+  "unity_notes": {
+    "model": null,
+    "hdri": null
+  },
+  "source": "polyhaven",
+  "id": "wood_planks_grey",
+  "retrieved": "2026-12-12",
+  "files": [
+    {
+      "path": "Diffuse_1k.jpg",
+      "sha256": "d758be23e8fe7bfbd73bc4ab257cfd59406e1835f6557c12a67cd4fdb15de0d8",
+      "bytes": 228279,
+      "unity": {
+        "sRGB": true
+      }
+    },
+    {
+      "path": "Rough_1k.jpg",
+      "sha256": "ef640502cec94bd2b6500e252891a778a7a721be16b5536d4efc9fe4d99b12aa",
+      "bytes": 186804,
+      "unity": {
+        "sRGB": false
+      }
+    },
+    {
+      "path": "Displacement_1k.jpg",
+      "sha256": "921dc7d6e111df5a25e6d91601858eca0d0996c6af70e69f02bd62a7241bae3a",
+      "bytes": 26300,
+      "unity": {
+        "sRGB": false
+      }
+    },
+    {
+      "path": "AO_1k.jpg",
+      "sha256": "baee35ae240bd5a39e005b1f40fec7fe3f16d2158e954e913737d73699d4cee9",
+      "bytes": 52532,
+      "unity": {
+        "sRGB": false
+      }
+    },
+    {
+      "path": "nor_gl_1k.jpg",
+      "sha256": "5e570e57d688b016b217b9e8e0592f9a8b3364406e22bf6cd775da990452bdb6",
+      "bytes": 157419,
+      "unity": {}
+    },
+    {
+      "path": "arm_1k.jpg",
+      "sha256": "0464853147811dd6dcf9f286ca3753fb63fa654d081ae708070fbf0fd4614d97",
+      "bytes": 155198,
+      "unity": {
+        "sRGB": false,
+        "note": "R=AO G=Rough B=Metal"
+      }
+    }
+  ],
+  "promoted_to": null
+}

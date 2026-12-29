@@ -1,0 +1,262 @@
+{
+ "Own_Env_Rock_01": {
+  "name": "Own_Env_Rock_01",
+  "tris": 320,
+  "size_m": [
+   0.651,
+   0.522,
+   0.527
+  ],
+  "materials": [
+   "Rock",
+   "Moss"
+  ]
+ },
+ "Own_Env_Rock_02": {
+  "name": "Own_Env_Rock_02",
+  "tris": 400,
+  "size_m": [
+   0.748,
+   0.518,
+   0.355
+  ],
+  "materials": [
+   "Rock",
+   "Moss"
+  ]
+ },
+ "Own_Env_Rock_03": {
+  "name": "Own_Env_Rock_03",
+  "tris": 320,
+  "size_m": [
+   0.485,
+   0.636,
+   0.596
+  ],
+  "materials": [
+   "Rock",
+   "Moss"
+  ]
+ },
+ "Own_Env_Rock_04": {
+  "name": "Own_Env_Rock_04",
+  "tris": 320,
+  "size_m": [
+   1.823,
+   1.513,
+   1.159
+  ],
+  "materials": [
+   "Rock",
+   "Moss"
+  ]
+ },
+ "Own_Env_Rock_05": {
+  "name": "Own_Env_Rock_05",
+  "tris": 400,
+  "size_m": [
+   1.899,
+   1.333,
+   1.608
+  ],
+  "materials": [
+   "Rock",
+   "Moss"
+  ]
+ },
+ "Own_Env_Rock_06": {
+  "name": "Own_Env_Rock_06",
+  "tris": 400,
+  "size_m": [
+   1.866,
+   1.541,
+   1.285
+  ],
+  "materials": [
+   "Rock",
+   "Moss"
+  ]
+ },
+ "Own_Env_Rock_07": {
+  "name": "Own_Env_Rock_07",
+  "tris": 480,
+  "size_m": [
+   4.049,
+   2.701,
+   2.084
+  ],
+  "materials": [
+   "Rock",
+   "Moss"
+  ]
+ },
+ "Own_Env_Rock_08": {
+  "name": "Own_Env_Rock_08",
+  "tris": 480,
+  "size_m": [
+   4.558,
+   2.179,
+   2.477
+  ],
+  "materials": [
+   "Rock",
+   "Moss"
+  ]
+ },
+ "Own_Env_GorgeRock_01": {
+  "name": "Own_Env_GorgeRock_01",
+  "tris": 476,
+  "size_m": [
+   1.806,
+   1.492,
+   1.051
+  ],
+  "materials": [
+   "Rock",
+   "Moss"
+  ]
+ },
+ "Own_Env_GorgeRock_02": {
+  "name": "Own_Env_GorgeRock_02",
+  "tris": 292,
+  "size_m": [
+   1.454,
+   1.044,
+   1.416
+  ],
+  "materials": [
+   "Rock",
+   "Moss"
+  ]
+ },
+ "Own_Env_GorgeRock_03": {
+  "name": "Own_Env_GorgeRock_03",
+  "tris": 376,
+  "size_m": [
+   2.704,
+   1.18,
+   0.965
+  ],
+  "materials": [
+   "Rock",
+   "Moss"
+  ]
+ },
+ "Own_Env_GorgeRock_04": {
+  "name": "Own_Env_GorgeRock_04",
+  "tris": 208,
+  "size_m": [
+   1.304,
+   1.192,
+   0.931
+  ],
+  "materials": [
+   "Rock",
+   "Moss"
+  ]
+ },
+ "Own_Env_GorgeRock_05": {
+  "name": "Own_Env_GorgeRock_05",
+  "tris": 584,
+  "size_m": [
+   1.749,
+   1.453,
+   0.583
+  ],
+  "materials": [
+   "Rock",
+   "Moss"
+  ]
+ },
+ "Own_Env_GorgeRock_06": {
+  "name": "Own_Env_GorgeRock_06",
+  "tris": 312,
+  "size_m": [
+   1.605,
+   1.095,
+   1.051
+  ],
+  "materials": [
+   "Rock",
+   "Moss"
+  ]
+ },
+ "Own_Env_MossRock_01": {
+  "name": "Own_Env_MossRock_01",
+  "tris": 400,
+  "size_m": [
+   2.022,
+   2.026,
+   1.976
+  ],
+  "materials": [
+   "Rock",
+   "Moss"
+  ]
+ },
+ "Own_Env_MossRock_02": {
+  "name": "Own_Env_MossRock_02",
+  "tris": 320,
+  "size_m": [
+   2.187,
+   2.709,
+   1.626
+  ],
+  "materials": [
+   "Rock",
+   "Moss"
+  ]
+ },
+ "Own_Env_MossRock_03": {
+  "name": "Own_Env_MossRock_03",
+  "tris": 480,
+  "size_m": [
+   1.783,
+   1.616,
+   2.653
+  ],
+  "materials": [
+   "Rock",
+   "Moss"
+  ]
+ },
+ "Own_Env_MossRock_04": {
+  "name": "Own_Env_MossRock_04",
+  "tris": 560,
+  "size_m": [
+   2.61,
+   2.323,
+   1.598
+  ],
+  "materials": [
+   "Rock",
+   "Moss"
+  ]
+ },
+ "Own_Env_MossRock_05": {
+  "name": "Own_Env_MossRock_05",
+  "tris": 320,
+  "size_m": [
+   1.865,
+   1.483,
+   1.278
+  ],
+  "materials": [
+   "Rock",
+   "Moss"
+  ]
+ },
+ "Own_Env_MossRock_06": {
+  "name": "Own_Env_MossRock_06",
+  "tris": 400,
+  "size_m": [
+   2.464,
+   2.233,
+   2.932
+  ],
+  "materials": [
+   "Rock",
+   "Moss"
+  ]
+ }
+}

@@ -1,0 +1,46 @@
+[
+ {
+  "tag": "C1",
+  "length": 32.6,
+  "deckWidth": 7.0,
+  "deckTop": 0.02,
+  "gapHalf": 3.0,
+  "bedDepth": 14.5,
+  "suspension": true,
+  "seed": 11,
+  "railH": 2.0,
+  "minClear": 5.379,
+  "anchorY": [
+   -2.795,
+   -2.795,
+   1.486,
+   1.486
+  ]
+ },
+ {
+  "tag": "C2",
+  "length": 20.0,
+  "deckWidth": 7.0,
+  "deckTop": 0.02,
+  "gapHalf": 0.0,
+  "bedDepth": 3.5,
+  "suspension": false,
+  "seed": 18,
+  "railH": 2.0,
+  "minClear": 5.379,
+  "anchorY": []
+ },
+ {
+  "tag": "C3",
+  "length": 20.0,
+  "deckWidth": 7.0,
+  "deckTop": 0.02,
+  "gapHalf": 1.5,
+  "bedDepth": 3.0,
+  "suspension": false,
+  "seed": 25,
+  "railH": 2.0,
+  "minClear": 5.379,
+  "anchorY": []
+ }
+]

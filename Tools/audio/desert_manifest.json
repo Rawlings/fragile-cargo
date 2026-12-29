@@ -1,0 +1,74 @@
+{
+  "generator": "Tools/audio/gen_desert_audio.py",
+  "license": "CC0 / own work, procedurally synthesised, no third-party samples",
+  "human_verified": false,
+  "rate": 22050,
+  "sounds": {
+    "desert_wind_loop": {
+      "seconds": 36.0,
+      "loop": true,
+      "role": "bed: filtered noise with slow periodic gust swell, 36 s",
+      "sha256": "ebef6cc4cd9839deb48f290afa6f85fa41e8e7b380b4970a5357c4fbe7f0db23"
+    },
+    "gust_warn": {
+      "seconds": 5.0,
+      "loop": false,
+      "role": "rising whoosh while the SaltGust curtain marches in",
+      "sha256": "24da319279db36ecf48446c72911842a17d8605ad14e77c77696fe96aefff40a"
+    },
+    "gust_blow_loop": {
+      "seconds": 6.0,
+      "loop": true,
+      "role": "the gust itself, volume follows strength",
+      "sha256": "3e8ef0b9e015aa788cd063027b0cce883c3dff8358e7a05c3a25c501c74d6960"
+    },
+    "slab_grind": {
+      "seconds": 3.0,
+      "loop": false,
+      "role": "stone on stone while a causeway slab shifts",
+      "sha256": "26937fecbd07f84fe7e4c308551cf91ee32fcd1903db45b3e3053369c1f04487"
+    },
+    "slab_crumble": {
+      "seconds": 1.8,
+      "loop": false,
+      "role": "grit and a thump when a slab drops",
+      "sha256": "f7fab2eedff464854ed6a28b7122c33a62d7840ab0014e26d5f4ce429e7520bf"
+    },
+    "slab_rumble_loop": {
+      "seconds": 6.0,
+      "loop": true,
+      "role": "low rumble while a slab is moving",
+      "sha256": "850b240c2a2a3c532ecfeeab76ef23b17214d82f94843e1c7c4c3b3a347da787"
+    },
+    "wheel_roll_loop": {
+      "seconds": 4.0,
+      "loop": true,
+      "role": "runaway stone wheel rolling, one thud per revolution",
+      "sha256": "7de66cdb9d15ce6b549496f505d8429bec47c17ffed7ba6fdac4a20f5bb78018"
+    },
+    "wheel_impact": {
+      "seconds": 0.9,
+      "loop": false,
+      "role": "wheel hits the channel wall / crumbles",
+      "sha256": "5192757aef46ea084514c860e88e0dbd77a377ff7ba8c890bd68b2795f80d173"
+    },
+    "dust_puff": {
+      "seconds": 0.7,
+      "loop": false,
+      "role": "soft whoosh of dust",
+      "sha256": "5e57650368ee8f4e087925bd77e6c429d084390afa0f651d2562ffda648f0769"
+    },
+    "sand_land": {
+      "seconds": 0.45,
+      "loop": false,
+      "role": "soft thump of a landing on sand",
+      "sha256": "e9000d1ae595adedee22ddfc98d75a1ce2f942cbc0edf21b74c0541e8a2b9af4"
+    },
+    "distant_hum_loop": {
+      "seconds": 12.0,
+      "loop": true,
+      "role": "distant drone for the pyramid region",
+      "sha256": "5619b08a8dfeb55e581766d2d01cdd4620a70a9293514d03911ee7699bea4aa2"
+    }
+  }
+}

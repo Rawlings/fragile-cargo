@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7c36c14272547b5916deb0f586681cd, type: 3}
+  m_Name: RenderScaleConfig
+  m_EditorClassIdentifier: FragileCargo.Game::FragileCargo.Game.RenderScaleConfig
+  dropScale: 0.67
+  dropAboveMs: 18
+  recoverBelowMs: 12.5
+  framesToDrop: 20
+  framesToRecover: 240
+  useFsr: 1
+  fsrSharpness: 0.92

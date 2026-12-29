@@ -1,0 +1,82 @@
+{
+  "assets": [
+    {
+      "name": "Kenney Car Kit 3.1",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/car-kit",
+      "file": "kenney_car-kit_3.1.zip",
+      "bytes": 4814237,
+      "used": "Assets/_Project/Art/Kenney/Cars (cone, cone-flat, box, delivery, truck-flat)",
+      "author": "Kenney (kenney.nl)"
+    },
+    {
+      "name": "Kenney Watercraft Kit 2.0",
+      "license": "CC0-1.0",
+      "source": "https://opengameart.org/content/watercraft-kit",
+      "file": "kenney_watercraft_kit_0.zip",
+      "bytes": 1884801,
+      "used": "Assets/_Project/Art/Kenney/Watercraft (cargo containers/piles, buoys, small boats, ship, gate)",
+      "author": "Kenney (kenney.nl)"
+    },
+    {
+      "source": "polyhaven",
+      "id": "fern_02",
+      "name": "Fern 02",
+      "license": "CC0-1.0",
+      "authors": [
+        "Rob Tuytel",
+        "Rico Cilliers"
+      ],
+      "source_page": "https://polyhaven.com/a/fern_02",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "polyhaven",
+      "id": "anthurium_botany_01",
+      "name": "Anthurium Botany 01",
+      "license": "CC0-1.0",
+      "authors": [
+        "Rob Tuytel",
+        "Rico Cilliers"
+      ],
+      "source_page": "https://polyhaven.com/a/anthurium_botany_01",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "polyhaven",
+      "id": "pachira_aquatica_01",
+      "name": "Pachira Aquatica 01",
+      "license": "CC0-1.0",
+      "authors": [
+        "Rob Tuytel",
+        "Rico Cilliers"
+      ],
+      "source_page": "https://polyhaven.com/a/pachira_aquatica_01",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "source": "polyhaven",
+      "id": "rock_boulder_dry",
+      "name": "Rock Boulder Dry",
+      "license": "CC0-1.0",
+      "authors": [
+        "Dimitrios Savva",
+        "Rico Cilliers"
+      ],
+      "source_page": "https://polyhaven.com/a/rock_boulder_dry",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "source": "polyhaven",
+      "id": "rock_boulder_cracked",
+      "name": "Rock Boulder Cracked",
+      "license": "CC0-1.0",
+      "authors": [
+        "Dario Barresi",
+        "Dimitrios Savva"
+      ],
+      "source_page": "https://polyhaven.com/a/rock_boulder_cracked",
+      "retrieved": "2026-12-16"
+    }
+  ]
+}

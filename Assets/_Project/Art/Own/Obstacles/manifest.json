@@ -1,0 +1,42 @@
+{
+ "Own_Prop_LogWall": {
+  "name": "Own_Prop_LogWall",
+  "tris": 5572,
+  "size_m": [
+   5.079,
+   3.752,
+   2.034
+  ],
+  "materials": [
+   "VC_WoodDark",
+   "VC_LogBark",
+   "VC_WoodEnd",
+   "VC_Rust",
+   "VC_Dark",
+   "VC_Rubber",
+   "VC_Metal",
+   "VC_Wood",
+   "VC_Rope"
+  ]
+ },
+ "Own_Prop_WinchHill": {
+  "name": "Own_Prop_WinchHill",
+  "tris": 12528,
+  "size_m": [
+   20.815,
+   49.092,
+   8.889
+  ],
+  "materials": [
+   "VC_WoodDark",
+   "VC_Wood",
+   "VC_WoodGrey",
+   "Bark",
+   "VC_WoodEnd",
+   "VC_Dark",
+   "VC_Metal",
+   "VC_Rust",
+   "VC_Rope"
+  ]
+ }
+}

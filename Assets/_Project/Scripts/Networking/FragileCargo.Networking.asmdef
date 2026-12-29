@@ -1,0 +1,14 @@
+{
+  "name": "FragileCargo.Networking",
+  "rootNamespace": "FragileCargo.Networking",
+  "references": ["FragileCargo.Core", "FragileCargo.VehiclePhysics", "FragileCargo.CargoSystem", "FragileCargo.FieldBuilding", "FishNet.Runtime", "FishyFacepunch"],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

@@ -1,0 +1,145 @@
+{
+ "Own_Env_Cattail_01": {
+  "name": "Own_Env_Cattail_01",
+  "tris": 360,
+  "size_m": [
+   1.187,
+   1.216,
+   1.961
+  ],
+  "materials": [
+   "Bark",
+   "Grass"
+  ]
+ },
+ "Own_Env_Cattail_02": {
+  "name": "Own_Env_Cattail_02",
+  "tris": 274,
+  "size_m": [
+   1.01,
+   1.032,
+   2.069
+  ],
+  "materials": [
+   "Bark",
+   "Grass"
+  ]
+ },
+ "Own_Env_LilyPads_01": {
+  "name": "Own_Env_LilyPads_01",
+  "tris": 274,
+  "size_m": [
+   2.366,
+   1.595,
+   0.083
+  ],
+  "materials": [
+   "Flower",
+   "Leaf"
+  ]
+ },
+ "Own_Env_LilyPads_02": {
+  "name": "Own_Env_LilyPads_02",
+  "tris": 170,
+  "size_m": [
+   2.012,
+   1.059,
+   0.083
+  ],
+  "materials": [
+   "Flower",
+   "Leaf"
+  ]
+ },
+ "Own_Env_Driftwood_01": {
+  "name": "Own_Env_Driftwood_01",
+  "tris": 368,
+  "size_m": [
+   2.413,
+   1.966,
+   1.004
+  ],
+  "materials": [
+   "Wood"
+  ]
+ },
+ "Own_Env_Driftwood_02": {
+  "name": "Own_Env_Driftwood_02",
+  "tris": 254,
+  "size_m": [
+   1.198,
+   2.421,
+   0.975
+  ],
+  "materials": [
+   "Wood"
+  ]
+ },
+ "Own_Env_SunkLog_01": {
+  "name": "Own_Env_SunkLog_01",
+  "tris": 566,
+  "size_m": [
+   4.297,
+   1.006,
+   0.804
+  ],
+  "materials": [
+   "LogBark",
+   "EndGrain",
+   "WoodDark"
+  ]
+ },
+ "Own_Env_SunkLog_02": {
+  "name": "Own_Env_SunkLog_02",
+  "tris": 566,
+  "size_m": [
+   3.46,
+   0.82,
+   0.857
+  ],
+  "materials": [
+   "LogBark",
+   "EndGrain",
+   "WoodDark"
+  ]
+ },
+ "Own_Env_BankLean_01": {
+  "name": "Own_Env_BankLean_01",
+  "tris": 478,
+  "size_m": [
+   1.959,
+   4.23,
+   3.223
+  ],
+  "materials": [
+   "Bark",
+   "Leaf"
+  ]
+ },
+ "Own_Env_BankLean_02": {
+  "name": "Own_Env_BankLean_02",
+  "tris": 406,
+  "size_m": [
+   1.733,
+   3.622,
+   2.43
+  ],
+  "materials": [
+   "Bark",
+   "Leaf"
+  ]
+ },
+ "Own_Env_BankRoots_01": {
+  "name": "Own_Env_BankRoots_01",
+  "tris": 184,
+  "size_m": [
+   1.817,
+   1.802,
+   0.596
+  ],
+  "materials": [
+   "Bark",
+   "Moss"
+  ]
+ }
+}

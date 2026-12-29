@@ -1,0 +1,42 @@
+{
+ "Own_Pyramid_Brazier_01": {
+  "name": "Own_Pyramid_Brazier_01",
+  "tris": 590,
+  "size_m": [
+   1.4,
+   1.4,
+   1.32
+  ],
+  "materials": [
+   "Flame",
+   "Sandstone",
+   "Strata",
+   "Gold",
+   "Hiero"
+  ]
+ },
+ "Own_Pyramid_SummitDrift_01": {
+  "name": "Own_Pyramid_SummitDrift_01",
+  "tris": 2604,
+  "size_m": [
+   7.997,
+   4.383,
+   0.493
+  ],
+  "materials": [
+   "Drift"
+  ]
+ },
+ "Own_Pyramid_SummitDrift_02": {
+  "name": "Own_Pyramid_SummitDrift_02",
+  "tris": 2620,
+  "size_m": [
+   5.388,
+   5.645,
+   0.522
+  ],
+  "materials": [
+   "Drift"
+  ]
+ }
+}

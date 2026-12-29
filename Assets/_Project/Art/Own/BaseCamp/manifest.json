@@ -1,0 +1,17 @@
+{
+ "Own_Prop_TarpFold_01": {
+  "name": "Own_Prop_TarpFold_01",
+  "tris": 616,
+  "size_m": [
+   1.617,
+   1.206,
+   0.48
+  ],
+  "materials": [
+   "Wood",
+   "WoodDark",
+   "Burlap",
+   "Rope"
+  ]
+ }
+}

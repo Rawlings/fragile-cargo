@@ -1,0 +1,92 @@
+{
+ "Own_Reveal_RimLedge_01": {
+  "name": "Own_Reveal_RimLedge_01",
+  "tris": 3200,
+  "size_m": [
+   20.6,
+   7.97,
+   6.59
+  ],
+  "materials": [
+   "RockAO"
+  ]
+ },
+ "Own_Reveal_RimLedge_02": {
+  "name": "Own_Reveal_RimLedge_02",
+  "tris": 3200,
+  "size_m": [
+   22.4,
+   9.66,
+   7.42
+  ],
+  "materials": [
+   "RockAO"
+  ]
+ },
+ "Own_Reveal_RimLedge_03": {
+  "name": "Own_Reveal_RimLedge_03",
+  "tris": 3200,
+  "size_m": [
+   25.2,
+   7.4,
+   5.77
+  ],
+  "materials": [
+   "RockAO"
+  ]
+ },
+ "Own_Reveal_Talus_01": {
+  "name": "Own_Reveal_Talus_01",
+  "tris": 11200,
+  "size_m": [
+   12.006,
+   5.974,
+   3.109
+  ],
+  "materials": [
+   "RedRock",
+   "RedRockPale"
+  ]
+ },
+ "Own_Reveal_Talus_02": {
+  "name": "Own_Reveal_Talus_02",
+  "tris": 12480,
+  "size_m": [
+   12.29,
+   7.045,
+   3.053
+  ],
+  "materials": [
+   "RedRock",
+   "RedRockPale"
+  ]
+ },
+ "Own_Reveal_Spire_01": {
+  "name": "Own_Reveal_Spire_01",
+  "tris": 6832,
+  "size_m": [
+   7.498,
+   6.498,
+   12.051
+  ],
+  "materials": [
+   "RedRock",
+   "RedRockPale",
+   "RedRockDark"
+  ]
+ },
+ "Own_Reveal_Spire_02": {
+  "name": "Own_Reveal_Spire_02",
+  "tris": 6832,
+  "size_m": [
+   9.145,
+   7.37,
+   14.317
+  ],
+  "materials": [
+   "RedRock",
+   "RedRockDark",
+   "RedRockPale"
+  ]
+ }
+}

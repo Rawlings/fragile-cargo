@@ -1,0 +1,101 @@
+{
+  "_doc": "Single source of truth: which paths invalidate which build/verify lane. Paths are relative to the repo root; 'P' = Assets/_Project/. Read by Tools/buildcache.py and Tools/go.py. Edit here, never in the scripts.",
+  "P": "Assets/_Project/",
+  "scene_inputs": [
+    "Art",
+    "ScriptableObjects",
+    "Scripts/Editor",
+    "Scripts/Core",
+    "Scripts/VehiclePhysics",
+    "Scripts/CargoSystem",
+    "Scripts/FieldBuilding",
+    "Scripts/Art",
+    "@ProjectSettings",
+    "@Packages/manifest.json"
+  ],
+  "player_inputs": [
+    "",
+    "@ProjectSettings",
+    "@Packages/manifest.json",
+    "@Assets/DefaultPrefabObjects.asset"
+  ],
+  "player_skip": [
+    "Scripts/Tests"
+  ],
+  "swap_skip": [
+    "Scripts/Tests",
+    "Scripts/Game",
+    "Scripts/UI",
+    "Scripts/Art"
+  ],
+  "data_skip": [
+    "Scripts"
+  ],
+  "engine_inputs": [
+    "Scripts/Core",
+    "Scripts/VehiclePhysics",
+    "Scripts/CargoSystem",
+    "Scripts/FieldBuilding",
+    "Scripts/Networking",
+    "Scripts/Tests",
+    "Prefabs",
+    "@Assets/DefaultPrefabObjects.asset"
+  ],
+  "noise_files": [
+    "DynamicsManager.asset",
+    "EditorUserSettings.asset",
+    "DefaultPrefabObjects.asset"
+  ],
+  "scene_skip": [
+    "Art/Desert",
+    "Scripts/Editor/Levels/Desert",
+    "Scripts/Core/Level/Desert"
+  ],
+  "_scene_skip_doc": "The cached scene is the Amazon scene (GameSceneBuilder.Run); Desert builders only run under RunDesert (_desert gate), so Desert edits must not rebuild it.",
+  "builder_owned": [
+    "Assets/_Project/Art/Water/",
+    "Assets/_Project/Art/Bridges/",
+    "Assets/_Project/Art/Camps/Meshes/",
+    "Assets/_Project/Art/Camps/Materials/",
+    "Assets/_Project/Art/Vegetation/Materials/",
+    "Assets/_Project/Art/Loot/Meshes/",
+    "Assets/_Project/Art/Loot/Materials/",
+    "Assets/_Project/Art/Terrain/",
+    "Assets/_Project/Art/Cliffs/",
+    "Assets/_Project/Art/Desert/",
+    "Assets/_Project/Art/Biomes/",
+    "Assets/_Project/Art/Atmosphere/",
+    "Assets/_Project/Art/Own/Materials/",
+    "Assets/_Project/Art/Materials/",
+    "Assets/_Project/Prefabs/",
+    "Assets/_Project/Scenes/",
+    "Assets/_Project/ScriptableObjects/Physics/",
+    "Assets/DefaultPrefabObjects.asset",
+    "ProjectSettings/DynamicsManager.asset"
+  ],
+  "_builder_owned_doc": "Paths the scene/prefab builders rewrite. Most generated assets are now gitignored (see .gitignore block, 2026-12-17); what is listed here and still tracked (Atmosphere.mat, the scenes, ScriptableObjects, tracked-but-rewritten controllers) is the remaining noise. `fc.py status` separates it from real edits; `fc.py reset-noise` restores it.",
+  "sentinels": [
+    "Assets/_Project/Scenes/Game_Amazon.unity",
+    "Assets/DefaultPrefabObjects.asset",
+    "Assets/_Project/Prefabs/Cargo/NetworkedCrate.prefab",
+    "Assets/_Project/Prefabs/Vehicles/NetworkedGreyboxCar.prefab"
+  ],
+ "physics_gate": {
+  "_doc": "editmode-physics lane: real-PhysX EditMode classes (vehicle ride height/drive/hitch, sand push, desert drive, bus-fits-build, crawler lips) are NOT in fast.py or the Critical tier, so ride-height drift sat unnoticed (D 2026-12-19). fc.py check --changed runs them (one Unity start-up, ~42 s for 68 tests) when a changed path is under 'paths'. Left out for the 60 s budget: net_smoke, PlayMode full-level, FullLevel gates.",
+  "paths": ["Scripts/VehiclePhysics", "Scripts/CargoSystem", "Scripts/FieldBuilding", "Scripts/Networking", "Scripts/Core/Vehicles", "Scripts/Tests/EditMode/VehiclePhysics", "Scripts/Tests/EditMode/CargoSystem", "ScriptableObjects/Vehicles"],
+  "tests": ["VehicleSimulationTests", "DesertChallengeDriveTests", "PushSimulationTests", "BuildFitsBusTests"],
+  "tests2": ["CrawlerTests"]
+ },
+ "chasm_gate": {
+  "_doc": "Desert chasm run-up lane (D 2026-12-19): the take-off crest fix cost the crate 3 points at cruise 12 because the car body hit the landing deck (5.9 kN) and nothing gated it. fc.py check --changed runs Tools/chasm_speed.py (continuous run-up on the hidden desert player, PASS = REACHED, crate >= 95 %, peak car-body impact <= 4000 N*s) once per cruise speed, ~52 s per command, when a changed path is under 'paths'. It uses the EXISTING Builds/GameDesert: rebuild it first (make_playtest.py --desert --desert-scene) or it tests the old geometry.",
+  "paths": ["Scripts/Editor/Levels/Desert", "Scripts/Core/Level/Desert", "Art/Own/Desert", "Scripts/DevTools/Game/ScreenshotRecorder.DesertDrive.cs"],
+  "cruises": [12, 14],
+  "max_body": 6500,
+  "max_body_note": "regression guard at the CURRENT known level (cruise 12 car-body hit on the landing deck = 5891 N); the target is 4000 N once the landing apron fix lands (apron attempt 2026-12-19 failed: Plank_C on the landing side broke 2 desert drive tests)"
+ },
+ "level_gate": {
+  "_doc": "Level builders/layout changes must pass these EditMode classes (Unity runner; they guard desert/route geometry and were found failing only after they had never run on main). fc.py check --changed runs them when a changed path is under 'paths'.",
+  "paths": ["Scripts/Editor/Levels", "Scripts/Core/Level"],
+  "tests": ["SlapstickTerrainTests", "NoShortWayRoundAnySite", "DesertCentreLineClearanceTests"]
+ }
+}

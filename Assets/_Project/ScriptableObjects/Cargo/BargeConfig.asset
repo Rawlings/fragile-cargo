@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 663f6a66ca7cd451488b2a3c509927f5, type: 3}
+  m_Name: BargeConfig
+  m_EditorClassIdentifier: FragileCargo.FieldBuilding::FragileCargo.FieldBuilding.BargeConfig
+  Size: {x: 8, y: 1.1, z: 22}
+  Mass: 10000
+  WaterLevel: -0.45
+  RestDraft: 0.6
+  BuoyancyDamping: 1
+  PointsPerSide: 6
+  MooringFrequency: 2
+  CastOffLoad: 5000
+  CastOffDelay: 2
+  Flow: {x: 0, y: 0, z: -1.5}
+  FlowFollowRate: 0.5
+  AngularDamping: 6
+  RideEnabled: 1
+  RideSpeed: 2.5
+  RideCentring: 0.15
+  RapidBoost: 1.9
+  WhirlSwirl: 3
+  WhirlSpin: 0.7
+  RapidChop: 0.28
+  YawRestore: 0.45
+  DockFrequency: 1.6
+  BumpImpulsePerSpeed: 80

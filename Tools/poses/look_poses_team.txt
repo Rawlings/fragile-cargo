@@ -1,0 +1,12 @@
+# team challenges: name arcS back up side pitch
+t1_barricade arc330 24 4 0 10
+t1_barricade_side arc330 12 5 -14 8
+t2_culvert arc657 22 4 0 10
+t2_culvert_side arc660 10 5 -14 8
+t3_winch arc1030 22 4 0 10
+t3_winch_top arc1050 14 8 -12 14
+t4_ford arc2745 24 4 0 10
+t4_ford_side arc2755 12 5 -14 8
+t5_bog arc2560 25 3 0 8
+t6_empty_road arc120 40 3 0 8
+t6_empty_road2 arc3470 40 3 0 8

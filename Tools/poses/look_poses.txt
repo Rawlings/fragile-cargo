@@ -1,0 +1,11 @@
+# name x y z yawDeg pitchDeg   (yaw 180 = looking toward -z, the run direction)
+01_basecamp      0  6 245  180 10
+02_basecamp_wide 30 25 255 215 18
+03_village     -35  8 195  200 8
+04_bridge_c1   -12  7 160  180 12
+05_sawmill      60  7 115  200 8
+06_bridge_c2   -34  7  32  180 12
+07_rivercamp   -45  8  40  200 10
+08_harbour       0 12 -30  180 12
+09_river_wide   40 30 -40  250 22
+10_overview    120 160 250 200 35

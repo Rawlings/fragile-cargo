@@ -1,0 +1,62 @@
+{
+  "_comment": "Pinned third-party code fetched by Tools/setup.py into Assets/ThirdParty (gitignored). FishNet itself comes from Packages/manifest.json. Empty sha256 = run `python3 Tools/setup.py --pin` once after bumping a version.",
+  "facepunch_steamworks": {
+    "version": "2.5.2",
+    "license": "MIT",
+    "url": "https://github.com/Facepunch/Facepunch.Steamworks/releases/download/2.5.2/Facepunch.Steamworks.2.5.2.zip",
+    "sha256": "83ef0b8b07bd5545c3732c65011f0baa9bf003cb53c2279c56397270368bca22"
+  },
+  "fishyfacepunch": {
+    "version": "4.1.0",
+    "license": "MIT",
+    "url": "https://github.com/FirstGearGames/FishyFacepunch/archive/refs/tags/4.1.0.zip",
+    "sha256": "7a27be6ccd38cb6ea36c72e18b40703db3b01e3540485ebbe0640e67b8d2b55f"
+  },
+  "kenney_car_kit": {
+    "version": "3.1",
+    "license": "CC0-1.0",
+    "url": "https://opengameart.org/sites/default/files/kenney_car-kit_3.1.zip",
+    "sha256": "fac7dacac5c7874348cf19729af3ef205f3d366493edaf0a827d93f4fdf3d0c4",
+    "pack": "Cars",
+    "models": [
+      "cone",
+      "cone-flat",
+      "box",
+      "delivery",
+      "truck-flat"
+    ]
+  },
+  "kenney_watercraft_kit": {
+    "version": "2.0",
+    "license": "CC0-1.0",
+    "url": "https://opengameart.org/sites/default/files/kenney_watercraft_kit_0.zip",
+    "sha256": "149e303de27b7eeb7b6b6ae3471649175b6ff6ad8b8e4afc8fc4b47a6e2940bb",
+    "pack": "Watercraft",
+    "models": [
+      "cargo-container-a",
+      "cargo-container-b",
+      "cargo-container-c",
+      "cargo-pile-a",
+      "cargo-pile-b",
+      "buoy",
+      "buoy-flag",
+      "boat-fishing-small",
+      "boat-row-small",
+      "boat-tow-a",
+      "ship-small",
+      "gate"
+    ]
+  },
+  "polyhaven_pachira_aquatica_01": {
+    "version": "1k fbx",
+    "license": "CC0-1.0",
+    "url": "https://polyhaven.com/a/pachira_aquatica_01",
+    "note": "Fetched by Tools/fetch_cc0_assets.py into Assets/_RawDownloads (gitignored); copied to Assets/_Project/Art/Vegetation/PolyHaven by AmazonVegetation; binary, stored in Git LFS."
+  },
+  "quaternius_universal_base_characters": {
+    "version": "Standard (free) 2026-12-12",
+    "license": "CC0-1.0",
+    "url": "https://quaternius.itch.io/universal-base-characters",
+    "note": "Manual itch.io download (no stable URL, no sha256); unzipped to Assets/_RawDownloads/quaternius_ubc, FBX+textures copied to Assets/_Project/Art/Characters/Quaternius (git-ignored until git-lfs). Not fetched by setup.py: the game uses its fallback avatar when absent."
+  }
+}

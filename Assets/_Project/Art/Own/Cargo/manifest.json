@@ -1,0 +1,155 @@
+{
+ "Own_Prop_Crate_01": {
+  "name": "Own_Prop_Crate_01",
+  "tris": 317,
+  "size_m": [
+   0.863,
+   0.864,
+   0.765
+  ],
+  "materials": [
+   "WoodDark",
+   "Wood",
+   "Metal",
+   "Rope"
+  ]
+ },
+ "Own_Prop_Crate_02": {
+  "name": "Own_Prop_Crate_02",
+  "tris": 419,
+  "size_m": [
+   0.75,
+   0.712,
+   0.715
+  ],
+  "materials": [
+   "WoodDark",
+   "Wood",
+   "Metal",
+   "Rope"
+  ]
+ },
+ "Own_Prop_Crate_03": {
+  "name": "Own_Prop_Crate_03",
+  "tris": 331,
+  "size_m": [
+   1.013,
+   0.532,
+   0.415
+  ],
+  "materials": [
+   "WoodDark",
+   "Wood",
+   "Metal",
+   "Rope"
+  ]
+ },
+ "Own_Prop_Crate_Preset_01": {
+  "name": "Own_Prop_Crate_Preset_01",
+  "tris": 789,
+  "size_m": [
+   1.767,
+   0.867,
+   1.215
+  ],
+  "materials": [
+   "WoodDark",
+   "Wood",
+   "Rope",
+   "Metal"
+  ]
+ },
+ "Own_Prop_Plank_01": {
+  "name": "Own_Prop_Plank_01",
+  "tris": 200,
+  "size_m": [
+   2.415,
+   0.261,
+   0.065
+  ],
+  "materials": [
+   "WoodDark",
+   "Wood",
+   "Metal"
+  ]
+ },
+ "Own_Prop_Rope_02": {
+  "name": "Own_Prop_Rope_02",
+  "tris": 511,
+  "size_m": [
+   0.737,
+   0.722,
+   0.177
+  ],
+  "materials": [
+   "Rope",
+   "WoodDark"
+  ]
+ },
+ "Own_Prop_Sack_01": {
+  "name": "Own_Prop_Sack_01",
+  "tris": 278,
+  "size_m": [
+   0.506,
+   0.426,
+   0.7
+  ],
+  "materials": [
+   "Burlap",
+   "Rope"
+  ]
+ },
+ "Own_Prop_Sack_02": {
+  "name": "Own_Prop_Sack_02",
+  "tris": 278,
+  "size_m": [
+   0.673,
+   0.5,
+   0.525
+  ],
+  "materials": [
+   "Burlap",
+   "Rope"
+  ]
+ },
+ "Own_Prop_Sack_03": {
+  "name": "Own_Prop_Sack_03",
+  "tris": 274,
+  "size_m": [
+   0.511,
+   0.425,
+   0.55
+  ],
+  "materials": [
+   "Rope",
+   "Burlap"
+  ]
+ },
+ "Own_Prop_Sack_Stack_01": {
+  "name": "Own_Prop_Sack_Stack_01",
+  "tris": 948,
+  "size_m": [
+   1.366,
+   0.849,
+   0.885
+  ],
+  "materials": [
+   "Burlap",
+   "Rope"
+  ]
+ },
+ "Own_Bld_Ladder_01": {
+  "name": "Own_Bld_Ladder_01",
+  "tris": 428,
+  "size_m": [
+   0.591,
+   0.056,
+   3.0
+  ],
+  "materials": [
+   "Wood",
+   "WoodDark",
+   "Metal"
+  ]
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "Own_Env_Fern_Broad_01": {
+  "name": "Own_Env_Fern_Broad_01",
+  "tris": 144,
+  "size_m": [
+   1.675,
+   1.743,
+   0.366
+  ],
+  "materials": [
+   "Leaf"
+  ]
+ },
+ "Own_Env_Fern_Broad_02": {
+  "name": "Own_Env_Fern_Broad_02",
+  "tris": 112,
+  "size_m": [
+   2.059,
+   2.1,
+   0.382
+  ],
+  "materials": [
+   "Leaf"
+  ]
+ },
+ "Own_Env_Reeds_01": {
+  "name": "Own_Env_Reeds_01",
+  "tris": 112,
+  "size_m": [
+   1.603,
+   1.162,
+   1.674
+  ],
+  "materials": [
+   "Grass"
+  ]
+ },
+ "Own_Env_Shrub_Low_01": {
+  "name": "Own_Env_Shrub_Low_01",
+  "tris": 256,
+  "size_m": [
+   1.342,
+   1.42,
+   0.761
+  ],
+  "materials": [
+   "Bark",
+   "Leaf"
+  ]
+ },
+ "Own_Env_Pebbles_01": {
+  "name": "Own_Env_Pebbles_01",
+  "tris": 96,
+  "size_m": [
+   0.341,
+   0.355,
+   0.155
+  ],
+  "materials": [
+   "Rock"
+  ]
+ }
+}

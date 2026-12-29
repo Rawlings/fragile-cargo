@@ -1,0 +1,13 @@
+# bus poses (absolute; rig spawns at 900,1400 yaw 235 on the Amazon route). Use: python3 Tools/tour.py --poses Tools/poses/look_poses_bus.txt --out Logs/bus
+bus_front34 894.8 34.5 1386.6 21 7
+bus_side 908.6 33.5 1387.7 333 3
+bus_rear34 921.5 34.5 1404.1 264 5
+bus_cockpit 899.3 33.4 1400.1 233 4
+rig_all 916.2 37 1382.1 330 10
+bus_chase 911.8 37.8 1411.0 226 22
+trailer_close 913 33.8 1401 293 14
+hero_front 895.5 36.2 1390.7 26 11
+hero_side 906.3 35.2 1391.0 325 7
+hero_rear 907.5 36.2 1407.0 253 11
+hero_driver 902.5 34.6 1393.5 338 2
+hero_flank 905.5 34.3 1398.5 270 4

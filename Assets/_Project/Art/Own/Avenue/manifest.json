@@ -1,0 +1,81 @@
+{
+ "Own_Avenue_Wheel_01": {
+  "name": "Own_Avenue_Wheel_01",
+  "tris": 6956,
+  "size_m": [
+   1.989,
+   5.215,
+   5.233
+  ],
+  "materials": [
+   "RedRock",
+   "RedRockDark",
+   "RedRockPale"
+  ]
+ },
+ "Own_Avenue_Alcove_01": {
+  "name": "Own_Avenue_Alcove_01",
+  "tris": 7990,
+  "size_m": [
+   9.851,
+   7.954,
+   8.062
+  ],
+  "materials": [
+   "RedRock",
+   "RedRockDark",
+   "RedRockPale"
+  ],
+  "wheel_clearance_m": 0.253,
+  "wheel_exit_sweep_min_m": 0.252
+ },
+ "Own_Avenue_PlateHand_01": {
+  "name": "Own_Avenue_PlateHand_01",
+  "tris": 6720,
+  "size_m": [
+   3.037,
+   3.034,
+   0.391
+  ],
+  "materials": [
+   "RedRock",
+   "RedRockDark",
+   "RedRockPale"
+  ]
+ },
+ "Own_Avenue_PlateFoot_01": {
+  "name": "Own_Avenue_PlateFoot_01",
+  "tris": 6720,
+  "size_m": [
+   3.027,
+   3.031,
+   0.394
+  ],
+  "materials": [
+   "RedRock",
+   "RedRockDark",
+   "RedRockPale"
+  ]
+ },
+ "Own_Avenue_ChannelRubble_01": {
+  "name": "Own_Avenue_ChannelRubble_01",
+  "tris": 912,
+  "size_m": [
+   5.772,
+   4.22,
+   1.622
+  ],
+  "materials": [
+   "RedRock",
+   "RedRockDark",
+   "RedRockPale"
+  ]
+ },
+ "_constants": {
+  "radius": 2.6,
+  "width": 1.5,
+  "plate": 3.0,
+  "deck_top": 0.18,
+  "lip_top": 0.26
+ }
+}

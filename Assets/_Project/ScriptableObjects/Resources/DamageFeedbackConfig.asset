@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1b2c3d4e5f60718293a4b5c6d7e8f01, type: 3}
+  m_Name: DamageFeedbackConfig
+  m_EditorClassIdentifier: FragileCargo.Core::FragileCargo.Core.DamageFeedbackConfig
+  DamageForMaxEffect: 12
+  MinShake: 0.25
+  ShakeMaxOffset: 0.35
+  ShakeMaxRollDegrees: 3.5
+  ShakeDecayPerSecond: 4.5
+  VignetteMaxAlpha: 0.5
+  VignetteSeconds: 0.7
+  FloatTextSeconds: 1.1
+  FloatTextRise: 60
+  ThumpVolume: 0.9
+  ThumpFullDamage: 12
+  ThumpMinFraction: 0.4
+  TiltWarnDegrees: 22
+  VerticalAccelWarn: 14
+  FullWarnMultiple: 2
+  PulseHz: 4

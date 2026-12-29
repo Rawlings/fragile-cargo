@@ -1,0 +1,86 @@
+{
+ "Own_RegionC_SaltTower_01": {
+  "name": "Own_RegionC_SaltTower_01",
+  "tris": 7000,
+  "size_m": [
+   9.889,
+   9.685,
+   12.499
+  ],
+  "materials": [
+   "Salt",
+   "SaltRose"
+  ]
+ },
+ "Own_RegionC_SaltTower_02": {
+  "name": "Own_RegionC_SaltTower_02",
+  "tris": 7000,
+  "size_m": [
+   8.223,
+   7.836,
+   8.553
+  ],
+  "materials": [
+   "Salt",
+   "SaltRose"
+  ]
+ },
+ "Own_RegionC_SaltTower_03": {
+  "name": "Own_RegionC_SaltTower_03",
+  "tris": 7000,
+  "size_m": [
+   6.475,
+   6.149,
+   5.68
+  ],
+  "materials": [
+   "Salt",
+   "SaltRose"
+  ]
+ },
+ "Own_RegionC_Facade_01": {
+  "name": "Own_RegionC_Facade_01",
+  "tris": 60000,
+  "size_m": [
+   59.623,
+   29.5,
+   39.091
+  ],
+  "materials": [
+   "RedRock",
+   "RedRockDark",
+   "RedRockPale",
+   "Shade",
+   "GateStone",
+   "Sandstone"
+  ]
+ },
+ "Own_RegionC_RuinWall_01": {
+  "name": "Own_RegionC_RuinWall_01",
+  "tris": 30000,
+  "size_m": [
+   18.258,
+   7.056,
+   12.522
+  ],
+  "materials": [
+   "Sandstone",
+   "Strata",
+   "GateStone"
+  ]
+ },
+ "Own_RegionC_Spire_01": {
+  "name": "Own_RegionC_Spire_01",
+  "tris": 7492,
+  "size_m": [
+   16.497,
+   12.962,
+   16.381
+  ],
+  "materials": [
+   "BoulderRed",
+   "BoulderDark",
+   "BoulderPale"
+  ]
+ }
+}

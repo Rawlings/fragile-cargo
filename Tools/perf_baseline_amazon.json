@@ -1,0 +1,190 @@
+{
+ "note": "Amazon, 25 tour poses, plain-main control pc_1 (2026-12-19). Counters (exact) are the hard gate; ms are comparable only inside the same session (perf_gate.py --same-session-control). First pose = warm-up, excluded from ms. Counters exist for the first 20 poses only (older desert_perf printed 40 lines).",
+ "level": "amazon",
+ "runs": 3,
+ "session": {
+  "label": "final builds 5dfa2ba4 2026-12-19",
+  "host": "Mac-mini.localdomain",
+  "git": "f75c90d7",
+  "time": "2026-12-19 12:02"
+ },
+ "counters": {
+  "t01_basecamp": {
+   "tris": 3439393,
+   "draws": 2190,
+   "batches": 1223,
+   "setPass": 233
+  },
+  "t02_basecamp_wide": {
+   "tris": 3896230,
+   "draws": 2640,
+   "batches": 1420,
+   "setPass": 226
+  },
+  "t03_track_start": {
+   "tris": 3301229,
+   "draws": 1973,
+   "batches": 1090,
+   "setPass": 286
+  },
+  "t04_ridge_view": {
+   "tris": 2000505,
+   "draws": 944,
+   "batches": 563,
+   "setPass": 147
+  },
+  "t05_gorge_bridge": {
+   "tris": 2046468,
+   "draws": 697,
+   "batches": 685,
+   "setPass": 162
+  },
+  "t05b_gorge_bridge_high": {
+   "tris": 2101407,
+   "draws": 786,
+   "batches": 774,
+   "setPass": 198
+  },
+  "t06_village": {
+   "tris": 3118643,
+   "draws": 3005,
+   "batches": 1304,
+   "setPass": 243
+  },
+  "t07_creek": {
+   "tris": 4139037,
+   "draws": 2708,
+   "batches": 1639,
+   "setPass": 354
+  },
+  "t08_sawmill": {
+   "tris": 2787088,
+   "draws": 1869,
+   "batches": 1237,
+   "setPass": 219
+  },
+  "t09_river_camp": {
+   "tris": 3097665,
+   "draws": 1928,
+   "batches": 1490,
+   "setPass": 272
+  },
+  "t10_harbour": {
+   "tris": 2502010,
+   "draws": 1186,
+   "batches": 1064,
+   "setPass": 196
+  },
+  "t11_overview": {
+   "tris": 1963558,
+   "draws": 1279,
+   "batches": 392,
+   "setPass": 58
+  },
+  "c01_logjam_approach": {
+   "tris": 4242123,
+   "draws": 2302,
+   "batches": 1328,
+   "setPass": 323
+  },
+  "c02_logjam_car": {
+   "tris": 3811454,
+   "draws": 1732,
+   "batches": 1052,
+   "setPass": 248
+  },
+  "c03_logjam_side": {
+   "tris": 3508537,
+   "draws": 1204,
+   "batches": 912,
+   "setPass": 290
+  },
+  "c04_slalom_approach": {
+   "tris": 4669363,
+   "draws": 4167,
+   "batches": 1958,
+   "setPass": 332
+  },
+  "c05_slalom_car": {
+   "tris": 4288616,
+   "draws": 3629,
+   "batches": 1955,
+   "setPass": 336
+  },
+  "c06_slalom_side": {
+   "tris": 3875432,
+   "draws": 2696,
+   "batches": 1693,
+   "setPass": 300
+  },
+  "t01b_hint_ahead": {
+   "tris": 3239618,
+   "draws": 1983,
+   "batches": 1084,
+   "setPass": 208
+  },
+  "t01c_ridge_tower": {
+   "tris": 3375941,
+   "draws": 1947,
+   "batches": 1070,
+   "setPass": 208
+  },
+  "t01d_early_hop_far": {
+   "tris": 3152812,
+   "draws": 2294,
+   "batches": 1162,
+   "setPass": 210
+  },
+  "t01e_early_hop_near": {
+   "tris": 2765081,
+   "draws": 705,
+   "batches": 653,
+   "setPass": 175
+  },
+  "t01f_gantry_from_camp": {
+   "tris": 3019685,
+   "draws": 1931,
+   "batches": 1005,
+   "setPass": 212
+  },
+  "t01g_ridge_tower_near": {
+   "tris": 2858038,
+   "draws": 955,
+   "batches": 812,
+   "setPass": 234
+  },
+  "t01h_ridge_tower_above_canopy": {
+   "tris": 2428794,
+   "draws": 1351,
+   "batches": 499,
+   "setPass": 70
+  }
+ },
+ "poses": {
+  "t01_basecamp": 24.3,
+  "t02_basecamp_wide": 26.4,
+  "t03_track_start": 22.5,
+  "t04_ridge_view": 18.1,
+  "t05_gorge_bridge": 16.4,
+  "t05b_gorge_bridge_high": 20.1,
+  "t06_village": 22.4,
+  "t07_creek": 28.4,
+  "t08_sawmill": 21.5,
+  "t09_river_camp": 23.7,
+  "t10_harbour": 24.3,
+  "t11_overview": 12.9,
+  "c01_logjam_approach": 27.4,
+  "c02_logjam_car": 20.6,
+  "c03_logjam_side": 23.2,
+  "c04_slalom_approach": 29.5,
+  "c05_slalom_car": 28.1,
+  "c06_slalom_side": 29.0,
+  "t01b_hint_ahead": 21.5,
+  "t01c_ridge_tower": 20.6,
+  "t01d_early_hop_far": 20.3,
+  "t01e_early_hop_near": 22.0,
+  "t01f_gantry_from_camp": 21.8,
+  "t01g_ridge_tower_near": 15.1,
+  "t01h_ridge_tower_above_canopy": 15.7
+ }
+}

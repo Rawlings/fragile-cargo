@@ -1,0 +1,164 @@
+{
+ "Own_Canyon_Cliff_A": {
+  "name": "Own_Canyon_Cliff_A",
+  "tris": 7798,
+  "size_m": [
+   18.571,
+   13.246,
+   20.721
+  ],
+  "materials": [
+   "RedRock",
+   "RedRockDark",
+   "RedRockPale"
+  ]
+ },
+ "Own_Canyon_Cliff_B": {
+  "name": "Own_Canyon_Cliff_B",
+  "tris": 5296,
+  "size_m": [
+   14.712,
+   11.086,
+   13.802
+  ],
+  "materials": [
+   "RedRock",
+   "RedRockDark",
+   "RedRockPale"
+  ]
+ },
+ "Own_Canyon_Cliff_C": {
+  "name": "Own_Canyon_Cliff_C",
+  "tris": 7436,
+  "size_m": [
+   22.51,
+   12.895,
+   21.192
+  ],
+  "materials": [
+   "RedRock",
+   "RedRockDark",
+   "RedRockPale"
+  ]
+ },
+ "Own_Canyon_Arch_Big": {
+  "name": "Own_Canyon_Arch_Big",
+  "tris": 3906,
+  "size_m": [
+   44.859,
+   7.054,
+   19.427
+  ],
+  "materials": [
+   "BoulderRed",
+   "BoulderDark",
+   "BoulderPale"
+  ]
+ },
+ "Own_Canyon_Hoodoo_A": {
+  "name": "Own_Canyon_Hoodoo_A",
+  "tris": 3646,
+  "size_m": [
+   5.215,
+   4.637,
+   9.064
+  ],
+  "materials": [
+   "RedRock",
+   "RedRockDark",
+   "RedRockPale"
+  ]
+ },
+ "Own_Canyon_Hoodoo_B": {
+  "name": "Own_Canyon_Hoodoo_B",
+  "tris": 3014,
+  "size_m": [
+   4.903,
+   4.419,
+   6.619
+  ],
+  "materials": [
+   "RedRock",
+   "RedRockDark",
+   "RedRockPale"
+  ]
+ },
+ "Own_Canyon_Hoodoo_C": {
+  "name": "Own_Canyon_Hoodoo_C",
+  "tris": 4432,
+  "size_m": [
+   4.656,
+   4.315,
+   12.876
+  ],
+  "materials": [
+   "RedRock",
+   "RedRockDark",
+   "RedRockPale"
+  ]
+ },
+ "Own_Canyon_Boulder_L": {
+  "name": "Own_Canyon_Boulder_L",
+  "tris": 1800,
+  "size_m": [
+   4.1,
+   5.3,
+   3.0
+  ],
+  "materials": [
+   "RockAO"
+  ]
+ },
+ "Own_Canyon_Boulder_M": {
+  "name": "Own_Canyon_Boulder_M",
+  "tris": 1200,
+  "size_m": [
+   2.94,
+   3.07,
+   1.86
+  ],
+  "materials": [
+   "RockAO"
+  ]
+ },
+ "Own_Canyon_Boulder_Loose": {
+  "name": "Own_Canyon_Boulder_Loose",
+  "tris": 1200,
+  "size_m": [
+   2.07,
+   1.57,
+   1.16
+  ],
+  "materials": [
+   "RockAO"
+  ]
+ },
+ "Own_Canyon_Buttress": {
+  "name": "Own_Canyon_Buttress",
+  "tris": 5168,
+  "size_m": [
+   11.814,
+   3.634,
+   10.676
+  ],
+  "materials": [
+   "RedRock",
+   "RedRockDark",
+   "RedRockPale"
+  ]
+ },
+ "Own_Canyon_Boulder_Phys": {
+  "name": "Own_Canyon_Boulder_Phys",
+  "tris": 1588,
+  "size_m": [
+   1.484,
+   1.543,
+   1.386
+  ],
+  "materials": [
+   "BoulderRed",
+   "BoulderDark",
+   "BoulderPale"
+  ]
+ }
+}

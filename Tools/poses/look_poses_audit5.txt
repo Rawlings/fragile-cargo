@@ -1,0 +1,31 @@
+# audit5 before/after poses: y=0 -> clamped to terrain+1.8 m by the recorder; camera stands on the track side looking at the structure
+a5_BellTower_0 499.4 0 652.5 -158 -6   # target 486.4 58.3 621.1
+a5_DecorTarp_1 401.1 0 180.2 -23 9   # target 396.5 52.1 191.3
+a5_LogPile_2 392.7 0 165.6 -68 9   # target 381.6 55.8 170.1
+a5_LogPile_3 389.1 0 171.9 -68 9   # target 378.1 56.5 176.5
+a5_StiltHut_4 509.2 0 642.3 0 9   # target 509.2 56.0 654.3
+a5_Tent_5 -380.1 0 47.1 90 9   # target -368.1 27.0 47.1
+a5_GatePost_6 874.1 0 1379.5 0 9   # target 874.1 30.3 1391.5
+a5_LogPile_7 405.2 0 189.4 -68 9   # target 394.1 54.0 194.0
+a5_Tent_8 912.9 0 1392.9 113 9   # target 924.0 34.9 1388.3
+a5_DecorTarp_9 -380.9 0 45.0 90 9   # target -368.9 26.0 45.0
+a5_StiltHut_10 492.0 0 640.6 180 9   # target 492.0 55.0 628.6
+a5_StiltHut_11 505.9 0 638.5 180 9   # target 505.9 55.0 626.5
+a5_GatePost_12 883.0 0 1391.1 180 9   # target 883.0 30.3 1379.1
+a5_Tent_13 905.2 0 1387.7 135 9   # target 913.7 34.1 1379.2
+a5_StiltHut_14 487.6 0 643.6 22 9   # target 492.2 55.8 654.7
+a5_DecorTarp_15 905.2 0 1414.1 22 9   # target 909.8 35.3 1425.2
+a5_Tent_16 402.8 0 186.1 113 9   # target 413.9 52.7 181.5
+a5_LanternMast_17 -388.4 0 48.8 90 -6   # target -354.4 31.7 48.8
+a5_Tent_18 -379.2 0 70.0 90 9   # target -367.2 32.3 70.0
+a5_Tent_19 910.3 0 1390.2 135 9   # target 918.8 34.7 1381.8
+a5_GatePost_20 4.6 0 -35.4 -113 9   # target -6.5 3.7 -40.0
+a5_GatePost_21 1.9 0 -28.9 158 9   # target 6.5 3.0 -40.0
+a5_StiltHut_22 479.5 0 639.1 -158 9   # target 474.9 58.1 628.0
+a5_Tent_23 -377.6 0 61.0 90 9   # target -365.6 31.9 61.0
+a5_ramp1_a -336.9 0 22.0 200 10
+a5_ramp1_b -343.1 0 5.0 20 10
+a5_ramp2_a 712.1 0 1344.5 200 10
+a5_ramp2_b 705.9 0 1327.5 20 10
+a5_saw_road_a 376.0 0 150.0 5 8
+a5_saw_road_b 380.0 0 215.0 185 8

@@ -1,0 +1,98 @@
+{
+ "Own_Env_FallenLog_01": {
+  "name": "Own_Env_FallenLog_01",
+  "tris": 528,
+  "size_m": [
+   5.851,
+   1.553,
+   1.491
+  ],
+  "materials": [
+   "Bark",
+   "Moss",
+   "Fungus",
+   "Leaf"
+  ]
+ },
+ "Own_Env_FallenLog_02": {
+  "name": "Own_Env_FallenLog_02",
+  "tris": 408,
+  "size_m": [
+   4.439,
+   1.229,
+   1.27
+  ],
+  "materials": [
+   "Bark",
+   "Moss",
+   "Fungus"
+  ]
+ },
+ "Own_Env_Snag_01": {
+  "name": "Own_Env_Snag_01",
+  "tris": 492,
+  "size_m": [
+   3.716,
+   1.824,
+   4.269
+  ],
+  "materials": [
+   "Bark",
+   "Moss",
+   "Leaf"
+  ]
+ },
+ "Own_Env_Snag_02": {
+  "name": "Own_Env_Snag_02",
+  "tris": 462,
+  "size_m": [
+   1.873,
+   3.291,
+   3.471
+  ],
+  "materials": [
+   "Bark",
+   "Moss",
+   "Leaf"
+  ]
+ },
+ "Own_Env_Termite_01": {
+  "name": "Own_Env_Termite_01",
+  "tris": 318,
+  "size_m": [
+   1.513,
+   1.22,
+   1.41
+  ],
+  "materials": [
+   "Clay",
+   "Moss"
+  ]
+ },
+ "Own_Env_Bromeliad_01": {
+  "name": "Own_Env_Bromeliad_01",
+  "tris": 150,
+  "size_m": [
+   0.663,
+   0.726,
+   0.489
+  ],
+  "materials": [
+   "Flower",
+   "Leaf"
+  ]
+ },
+ "Own_Env_Bromeliad_02": {
+  "name": "Own_Env_Bromeliad_02",
+  "tris": 120,
+  "size_m": [
+   0.494,
+   0.505,
+   0.364
+  ],
+  "materials": [
+   "Flower",
+   "Leaf"
+  ]
+ }
+}

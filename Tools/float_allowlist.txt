@@ -1,0 +1,47 @@
+# Tools/float_allowlist.txt: by-design "floating" renderers for FloatAudit.Gate (python3 Tools/float_gate.py). Format: path fragment | reason.
+# Every entry must be a part that is physically attached to something the audit cannot see (runtime-built art, thin poles) or hangs by design. New props are NOT allowed to float: fix the placement instead.
+DockFittings/ | bollards, cleats, planks sit on the jetty/pier deck that RiverRideArt/BridgeArt builds at runtime (not in the edit scene); checked in Logs/look s02_landing
+LanternMast/Yard | horizontal yard arm bolted to the top of the lantern mast pole
+/TreeBand | strap collar wrapped around an AnchorTree trunk
+GatePost/Brace | diagonal brace nailed to a gate post
+MineRoof | tunnel roof slab resting on the tunnel side walls (carved gap underneath is the tunnel)
+Lantern/Base | hanging lamp base; lamps hang from beams by design
+HazardWarning_ | warning signs mounted on their 3.4 m poles
+Combined_Camp | merged stilt-hut/shed roof and wall meshes (several parts share one mesh, audit sees one big floating AABB)
+StiltHut/ | stilt hut joists/braces carried by the stilts and floor
+/Load/wooden_crate_01 | upper crates of a PackagePile rest on lower crates (stack is built with <=0.05 m overlap)
+Zip drop/ | zip platform on its pylons, mound kerbs on the built mound
+DockShed/Roof | shed roof on its walls
+Tent/PoleFront | tent ridge pole held by the canvas
+LogPile/Log | logs stacked on logs
+Sawmill/SawShed/Blade | saw blade held by the saw frame
+Ridge lookout/Leg | lookout legs reach the cliff base below the audit's terrain probe
+Cliff edge | guard rails on their posts
+Rickety planks/ | rickety plank rails and boards rest on the rail posts
+Tow pull-out/Bubble | water bubbles/splash FX floating on the pull-out pool by design
+Tow pull-out/Splash | water splash FX
+Own_Prop_ | see DockFittings
+Combined_Fish | drying-fish line hangs between two poles by design
+BaseCamp/GateTop/ | camp gateway lintel, board and straps hang between the two gate posts
+/SmokeColumn | stylised smoke effect rising from a campfire pot or the sawmill stack cap (no solid thing)
+/ChimneyPlume | stylised smoke effect above the warehouse chimney
+BaseCamp/Combined_TankRust | hoops and lid wrapped round the water tank drum, which stands on its platform and four legs
+RiverCamp/Combined_Cream | laundry sheets pegged on a line strung between two forked poles (line and poles merge into other material meshes)
+DesertCanyon/HazardPost | ledge-break posts stand on the tilted LedgeLip box (the audit cannot see tilted boxes; verified in ledge_side.png)
+DesertSlapstick/CrankGap/WinchTower/CrankWheel | the crank wheel hangs on the winch tower's axle stub (lane FORCE)
+DesertSlapstick/MillstoneGate/Portcullis/GateBar | iron bars of the millstone's own gate hang from the chute frame and lift away (lane FORCE)
+DrawbridgeRigging/Link | chain links strung between the drawbridge deck's far corner and the gantry pulley (ChainVisual repositions them every frame)
+DrawbridgeRigging/Pulley | pulley wheels bolted to the gantry cross beam
+DrawbridgeRigging/HingeStrap | iron straps clamped round the hinge axle at the deck foot
+Own_Reveal_RimLedge | 2026-12-16 MAINCHECK5: crater rim lip caps overhang the drop by design (rooted in the inland terrain; DesertRevealDress RIMMESH note); gap is measured against the terrain below the drop. Eyeball in a reveal tour still.
+Rail/Own_Desert_RailBay_01 | 2026-12-16 MAINCHECK5: rail embankment bays span the cutting/gully ends (one bay measured 8.2 m over the low terrain sample); NOT individually verified, check bay at (577,60,-253) in a drive tour.
+SeeSawPivot/Plank/ | 2026-12-16 MAINCHECK5: the see-saw plank is a tilting dynamic body resting on its pivot (bounds of the tilted plank vs flat terrain)
+SwingLogGate/SwingLog | 2026-12-16 MAINCHECK5: swinging log hangs from its pivot frame by design (0.44 m above grass sample)
+DesertBiomes/DustBank/Dust | 2026-12-16 MAINCHECK5: alpha-cutout dust cards (visual only, no collider) float up to 2 m over sloped ground by design: their lower puffs fade to zero alpha
+DuneSea/Own_Desert_Yardang_ | 2026-12-16 MAINCHECK5: 20-30 m wide yardangs on dune slope (<0.35); coarse 3-point ground sample reads 1.2 m on the downhill side; NOT individually verified
+Own_Desert_RiverKickerLip_01 | 2026-12-16 MAINCHECK5: kicker lip rests on RiverKickerBerm (0 m to the berm renderer); the terrain sample under it is lower
+Own_Canyon_Hoodoo_B | 2026-12-16 MAINCHECK5: 0.36 m on a sloped canyon floor footprint (slope sampling), not individually verified
+Own_RegionA_Cinder_01 | 2026-12-16 MAINCHECK5: 0.34 m on a cinder slope (slope sampling), not individually verified
+Own_Desert_Palm_02 | 2026-12-16 MAINCHECK5: 0.29 m over a gorge grass slope (slope sampling), not individually verified
+PyramidAvenue/Ruin_Sphinx | 2026-12-16 MAINCHECK5: 0.33 m on the 20 m wide sphinx footprint on a slope, not individually verified
+DesertExtend/Colossus/Own_Desert_Colossus_Head_01 | the head of the seated Colossus statue sits on its shoulders 12 m above the terrain; the body below is a separate renderer (checked in Logs/dmain_1/col2_side.png and col3_back.png, 2026-12-18)

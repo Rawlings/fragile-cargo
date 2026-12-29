@@ -1,0 +1,131 @@
+{
+ "Own_Env_Bush_Large_01": {
+  "name": "Own_Env_Bush_Large_01",
+  "tris": 540,
+  "size_m": [
+   2.91,
+   2.645,
+   1.551
+  ],
+  "materials": [
+   "Bark",
+   "Leaf"
+  ]
+ },
+ "Own_Env_Bush_Large_02": {
+  "name": "Own_Env_Bush_Large_02",
+  "tris": 488,
+  "size_m": [
+   2.575,
+   2.771,
+   1.889
+  ],
+  "materials": [
+   "Bark",
+   "Leaf"
+  ]
+ },
+ "Own_Env_Bush_Part_01": {
+  "name": "Own_Env_Bush_Part_01",
+  "tris": 254,
+  "size_m": [
+   1.567,
+   1.534,
+   0.839
+  ],
+  "materials": [
+   "Bark",
+   "Leaf"
+  ]
+ },
+ "Own_Env_Bush_Part_02": {
+  "name": "Own_Env_Bush_Part_02",
+  "tris": 248,
+  "size_m": [
+   1.433,
+   1.892,
+   0.791
+  ],
+  "materials": [
+   "Bark",
+   "Leaf",
+   "Moss"
+  ]
+ },
+ "Own_Env_Flowers_01": {
+  "name": "Own_Env_Flowers_01",
+  "tris": 100,
+  "size_m": [
+   0.706,
+   0.563,
+   0.491
+  ],
+  "materials": [
+   "Bark",
+   "Leaf",
+   "Flower"
+  ]
+ },
+ "Own_Env_Flowers_02": {
+  "name": "Own_Env_Flowers_02",
+  "tris": 146,
+  "size_m": [
+   0.644,
+   0.804,
+   0.483
+  ],
+  "materials": [
+   "Bark",
+   "Leaf",
+   "Flower"
+  ]
+ },
+ "Own_Env_Grass_01": {
+  "name": "Own_Env_Grass_01",
+  "tris": 90,
+  "size_m": [
+   0.484,
+   0.531,
+   0.362
+  ],
+  "materials": [
+   "Grass"
+  ]
+ },
+ "Own_Env_Grass_02": {
+  "name": "Own_Env_Grass_02",
+  "tris": 80,
+  "size_m": [
+   0.699,
+   0.576,
+   0.308
+  ],
+  "materials": [
+   "Grass"
+  ]
+ },
+ "Own_Env_Grass_Tall_01": {
+  "name": "Own_Env_Grass_Tall_01",
+  "tris": 128,
+  "size_m": [
+   0.793,
+   0.756,
+   1.241
+  ],
+  "materials": [
+   "Grass"
+  ]
+ },
+ "Own_Env_Grass_Tall_02": {
+  "name": "Own_Env_Grass_Tall_02",
+  "tris": 128,
+  "size_m": [
+   1.131,
+   1.286,
+   1.015
+  ],
+  "materials": [
+   "Grass"
+  ]
+ }
+}

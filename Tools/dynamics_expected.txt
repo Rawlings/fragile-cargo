@@ -1,0 +1,4 @@
+# sha256 of committed physics/build settings; a builder or an Editor session must never change them silently.
+# Deliberate change: update this file in the same commit and add a Docs/DECISIONS.md entry. Drift after a build: git checkout -- ProjectSettings/DynamicsManager.asset ProjectSettings/EditorBuildSettings.asset
+d102dd312ef330f5e5ca255c070fb34f68f59ec633d1e9fd67e2f2f6f88f66c8  ProjectSettings/DynamicsManager.asset
+728f308dd85758604b23281882ea9a34f8b14c91f52b27880abe5c51e1b04c84  ProjectSettings/EditorBuildSettings.asset

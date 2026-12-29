@@ -1,0 +1,7 @@
+{
+  "name": "FragileCargo.Art",
+  "rootNamespace": "FragileCargo.Game",
+  "references": ["FragileCargo.Core", "FragileCargo.VehiclePhysics", "FragileCargo.CargoSystem", "FragileCargo.FieldBuilding", "FragileCargo.Networking", "FragileCargo.UI", "Unity.InputSystem", "Unity.RenderPipelines.Universal.Runtime", "Unity.RenderPipelines.Core.Runtime"],
+  "includePlatforms": [], "excludePlatforms": [], "allowUnsafeCode": false, "overrideReferences": false, "precompiledReferences": [],
+  "autoReferenced": false, "defineConstraints": [], "versionDefines": [], "noEngineReferences": false
+}

@@ -1,0 +1,130 @@
+{
+ "Own_Biome_RimBlock_A": {
+  "name": "Own_Biome_RimBlock_A",
+  "tris": 2038,
+  "size_m": [
+   44.852,
+   32.997,
+   19.0
+  ],
+  "materials": [
+   "RedRock",
+   "RedRockDark",
+   "RedRockPale",
+   "RedRockCream",
+   "RedRockMaroon"
+  ]
+ },
+ "Own_Biome_RimBlock_B": {
+  "name": "Own_Biome_RimBlock_B",
+  "tris": 2758,
+  "size_m": [
+   34.497,
+   41.144,
+   25.0
+  ],
+  "materials": [
+   "RedRock",
+   "RedRockDark",
+   "RedRockPale",
+   "RedRockCream",
+   "RedRockMaroon"
+  ]
+ },
+ "Own_Biome_RimBlock_C": {
+  "name": "Own_Biome_RimBlock_C",
+  "tris": 1558,
+  "size_m": [
+   49.883,
+   36.096,
+   15.0
+  ],
+  "materials": [
+   "RedRock",
+   "RedRockDark",
+   "RedRockPale",
+   "RedRockCream",
+   "RedRockMaroon"
+  ]
+ },
+ "Own_Biome_GatePier_A": {
+  "name": "Own_Biome_GatePier_A",
+  "tris": 4706,
+  "size_m": [
+   28.665,
+   20.062,
+   29.0
+  ],
+  "materials": [
+   "RedRock",
+   "RedRockDark",
+   "RedRockPale",
+   "RedRockCream",
+   "RedRockMaroon"
+  ]
+ },
+ "Own_Biome_GatePier_B": {
+  "name": "Own_Biome_GatePier_B",
+  "tris": 3650,
+  "size_m": [
+   23.013,
+   25.414,
+   23.0
+  ],
+  "materials": [
+   "RedRock",
+   "RedRockDark",
+   "RedRockPale",
+   "RedRockCream",
+   "RedRockMaroon"
+  ]
+ },
+ "Own_Biome_PierStub": {
+  "name": "Own_Biome_PierStub",
+  "tris": 1802,
+  "size_m": [
+   18.208,
+   16.157,
+   12.5
+  ],
+  "materials": [
+   "RedRock",
+   "RedRockDark",
+   "RedRockPale",
+   "RedRockCream",
+   "RedRockMaroon"
+  ]
+ },
+ "Own_Biome_ArchPier": {
+  "name": "Own_Biome_ArchPier",
+  "tris": 5122,
+  "size_m": [
+   33.452,
+   22.008,
+   28.24
+  ],
+  "materials": [
+   "RedRock",
+   "RedRockDark",
+   "RedRockPale",
+   "RedRockCream",
+   "RedRockMaroon"
+  ]
+ },
+ "Own_Biome_Lintel": {
+  "name": "Own_Biome_Lintel",
+  "tris": 1484,
+  "size_m": [
+   15.929,
+   6.236,
+   5.512
+  ],
+  "materials": [
+   "RedRock",
+   "RedRockDark",
+   "RedRockPale",
+   "RedRockCream",
+   "RedRockMaroon"
+  ]
+ }
+}

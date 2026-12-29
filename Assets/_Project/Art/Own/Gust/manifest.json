@@ -1,0 +1,128 @@
+{
+ "Own_Gust_Sail_01": {
+  "name": "Own_Gust_Sail_01",
+  "tris": 7498,
+  "materials": {
+   "Canvas": [
+    "Canvas",
+    "CanvasDark",
+    "Stripe"
+   ],
+   "Masts": [
+    "WoodDark",
+    "CanvasDark",
+    "RustMetal",
+    "RedRock",
+    "RedRockDark"
+   ]
+  },
+  "parts": {
+   "Canvas": [
+    0.822,
+    9.051,
+    4.759
+   ],
+   "Masts": [
+    3.746,
+    11.32,
+    4.961
+   ]
+  },
+  "bounds_min": [
+   -0.71,
+   -5.662,
+   -0.138
+  ],
+  "bounds_max": [
+   3.287,
+   5.659,
+   4.823
+  ],
+  "size_m": [
+   3.997,
+   11.32,
+   4.961
+  ]
+ },
+ "Own_Gust_Plate_01": {
+  "name": "Own_Gust_Plate_01",
+  "tris": 2750,
+  "materials": {
+   "Plate": [
+    "RedRock",
+    "RedRockDark",
+    "RedRockPale",
+    "WoodDark",
+    "RustMetal",
+    "Stripe",
+    "CanvasDark"
+   ]
+  },
+  "parts": {
+   "Plate": [
+    3.334,
+    3.029,
+    0.608
+   ]
+  },
+  "bounds_min": [
+   -1.514,
+   -1.509,
+   -0.147
+  ],
+  "bounds_max": [
+   1.82,
+   1.519,
+   0.461
+  ],
+  "size_m": [
+   3.334,
+   3.029,
+   0.608
+  ]
+ },
+ "Own_Gust_Cairn_01": {
+  "name": "Own_Gust_Cairn_01",
+  "tris": 504,
+  "materials": {
+   "Cairn": [
+    "RedRock",
+    "RedRockDark",
+    "RedRockPale"
+   ]
+  },
+  "parts": {
+   "Cairn": [
+    1.341,
+    1.229,
+    1.706
+   ]
+  },
+  "bounds_min": [
+   -0.7,
+   -0.616,
+   -0.117
+  ],
+  "bounds_max": [
+   0.641,
+   0.613,
+   1.589
+  ],
+  "size_m": [
+   1.341,
+   1.229,
+   1.706
+  ]
+ },
+ "_constants": {
+  "mast_top": 4.7,
+  "mast_y": 4.6,
+  "boom_len": 9.4,
+  "cloth_width": 9.0,
+  "cloth_top": 4.55,
+  "plate": 3.0,
+  "deck_top": 0.18,
+  "lip_top": 0.23,
+  "canvas_pivot_y": 4.7
+ }
+}

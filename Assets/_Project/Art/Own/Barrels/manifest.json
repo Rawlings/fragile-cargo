@@ -1,0 +1,103 @@
+{
+ "Own_Prop_Barrel_Metal_01": {
+  "name": "Own_Prop_Barrel_Metal_01",
+  "tris": 688,
+  "size_m": [
+   0.584,
+   0.584,
+   0.922
+  ],
+  "materials": [
+   "Rust",
+   "Metal",
+   "Dark"
+  ]
+ },
+ "Own_Prop_Barrel_Metal_02": {
+  "name": "Own_Prop_Barrel_Metal_02",
+  "tris": 568,
+  "size_m": [
+   0.584,
+   0.584,
+   0.922
+  ],
+  "materials": [
+   "Rust",
+   "Dark",
+   "Metal"
+  ]
+ },
+ "Own_Prop_Barrel_Metal_03": {
+  "name": "Own_Prop_Barrel_Metal_03",
+  "tris": 516,
+  "size_m": [
+   0.584,
+   0.584,
+   0.5
+  ],
+  "materials": [
+   "Metal",
+   "Dark",
+   "Rust"
+  ]
+ },
+ "Own_Prop_Barrel_Wood_01": {
+  "name": "Own_Prop_Barrel_Wood_01",
+  "tris": 676,
+  "size_m": [
+   0.67,
+   0.67,
+   0.88
+  ],
+  "materials": [
+   "WoodDark",
+   "Wood",
+   "Metal"
+  ]
+ },
+ "Own_Prop_Barrel_Wood_02": {
+  "name": "Own_Prop_Barrel_Wood_02",
+  "tris": 676,
+  "size_m": [
+   0.647,
+   0.647,
+   1.1
+  ],
+  "materials": [
+   "WoodDark",
+   "Wood",
+   "Metal"
+  ]
+ },
+ "Own_Prop_Barrel_Wood_03": {
+  "name": "Own_Prop_Barrel_Wood_03",
+  "tris": 516,
+  "size_m": [
+   0.476,
+   0.5,
+   0.5
+  ],
+  "materials": [
+   "WoodDark",
+   "Wood",
+   "Metal"
+  ]
+ },
+ "Own_Prop_Barrel_Phys": {
+  "name": "Own_Prop_Barrel_Phys",
+  "tris": 1734,
+  "size_m": [
+   0.584,
+   0.584,
+   0.6
+  ],
+  "materials": [
+   "VC_DrumPaint",
+   "VC_Dark",
+   "VC_Metal",
+   "VC_DrumRust",
+   "VC_White",
+   "VC_Orange"
+  ]
+ }
+}

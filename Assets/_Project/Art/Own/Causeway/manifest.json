@@ -1,0 +1,131 @@
+{
+ "Own_Causeway_Slab_01": {
+  "name": "Own_Causeway_Slab_01",
+  "tris": 7462,
+  "materials": {
+   "Slab": [
+    "RedRock",
+    "RedRockDark",
+    "RedRockPale"
+   ]
+  },
+  "parts": {
+   "Slab": [
+    9.0,
+    22.0,
+    0.766
+   ]
+  },
+  "bounds_min": [
+   -4.5,
+   -11.0,
+   -0.586
+  ],
+  "bounds_max": [
+   4.5,
+   11.0,
+   0.18
+  ],
+  "size_m": [
+   9.0,
+   22.0,
+   0.766
+  ]
+ },
+ "Own_Causeway_Ballast_01": {
+  "name": "Own_Causeway_Ballast_01",
+  "tris": 6720,
+  "materials": {
+   "Ballast": [
+    "RedRock",
+    "RedRockDark",
+    "RedRockPale"
+   ]
+  },
+  "parts": {
+   "Ballast": [
+    3.019,
+    3.028,
+    0.392
+   ]
+  },
+  "bounds_min": [
+   -1.503,
+   -1.514,
+   -0.12
+  ],
+  "bounds_max": [
+   1.515,
+   1.514,
+   0.272
+  ],
+  "size_m": [
+   3.019,
+   3.028,
+   0.392
+  ]
+ },
+ "Own_Causeway_Gauge_01": {
+  "name": "Own_Causeway_Gauge_01",
+  "tris": 8228,
+  "materials": {
+   "Stele": [
+    "RedRock",
+    "RedRockDark",
+    "RedRockPale",
+    "Stripe",
+    "RustMetal"
+   ],
+   "Bob": [
+    "RedRock",
+    "RedRockDark",
+    "RedRockPale",
+    "Stripe",
+    "RustMetal",
+    "Rope"
+   ]
+  },
+  "parts": {
+   "Stele": [
+    2.262,
+    0.882,
+    3.835
+   ],
+   "Bob": [
+    0.44,
+    0.488,
+    1.958
+   ]
+  },
+  "bounds_min": [
+   -1.137,
+   -0.621,
+   -0.025
+  ],
+  "bounds_max": [
+   1.125,
+   0.426,
+   3.809
+  ],
+  "size_m": [
+   2.262,
+   1.047,
+   3.835
+  ]
+ },
+ "_constants": {
+  "slab_len": 22.0,
+  "slab_width": 9.0,
+  "thick": 0.55,
+  "kerb_top": 0.13,
+  "deck_top": 0.04,
+  "plate": 3.0,
+  "plate_deck_top": 0.18,
+  "hook": [
+   0.0,
+   -0.4,
+   3.0
+  ],
+  "bob_drop": 1.7
+ }
+}

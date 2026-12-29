@@ -1,0 +1,820 @@
+{
+ "Own_Desert_Saguaro_01": {
+  "name": "Own_Desert_Saguaro_01",
+  "tris": 4176,
+  "size_m": [
+   4.539,
+   2.033,
+   5.256
+  ],
+  "materials": [
+   "CactusSage",
+   "Spine"
+  ]
+ },
+ "Own_Desert_Saguaro_02": {
+  "name": "Own_Desert_Saguaro_02",
+  "tris": 4896,
+  "size_m": [
+   4.433,
+   3.253,
+   6.517
+  ],
+  "materials": [
+   "CactusSage",
+   "Spine"
+  ]
+ },
+ "Own_Desert_Saguaro_03": {
+  "name": "Own_Desert_Saguaro_03",
+  "tris": 3204,
+  "size_m": [
+   2.293,
+   1.531,
+   3.681
+  ],
+  "materials": [
+   "CactusSage",
+   "Spine"
+  ]
+ },
+ "Own_Desert_BarrelCactus_01": {
+  "name": "Own_Desert_BarrelCactus_01",
+  "tris": 1887,
+  "size_m": [
+   1.045,
+   1.03,
+   1.131
+  ],
+  "materials": [
+   "CactusBloom",
+   "CactusSage",
+   "Spine"
+  ]
+ },
+ "Own_Desert_BarrelCactus_02": {
+  "name": "Own_Desert_BarrelCactus_02",
+  "tris": 1563,
+  "size_m": [
+   0.938,
+   0.955,
+   1.492
+  ],
+  "materials": [
+   "CactusBloom",
+   "CactusSage",
+   "Spine"
+  ]
+ },
+ "Own_Desert_PricklyPear_01": {
+  "name": "Own_Desert_PricklyPear_01",
+  "tris": 1654,
+  "size_m": [
+   1.185,
+   0.692,
+   1.441
+  ],
+  "materials": [
+   "CactusBloom",
+   "CactusSage",
+   "Spine"
+  ]
+ },
+ "Own_Desert_Stake_Anchor_01": {
+  "name": "Own_Desert_Stake_Anchor_01",
+  "tris": 268,
+  "size_m": [
+   2.442,
+   0.953,
+   2.004
+  ],
+  "materials": [
+   "DuneRock",
+   "WoodDark",
+   "Rope"
+  ]
+ },
+ "Own_Desert_Abutment_01": {
+  "name": "Own_Desert_Abutment_01",
+  "tris": 704,
+  "size_m": [
+   8.875,
+   3.327,
+   2.589
+  ],
+  "materials": [
+   "DuneRock",
+   "GateStone",
+   "Hiero"
+  ]
+ },
+ "Own_Desert_LedgeDeck_01": {
+  "name": "Own_Desert_LedgeDeck_01",
+  "tris": 276,
+  "size_m": [
+   3.659,
+   6.4,
+   0.355
+  ],
+  "materials": [
+   "PlankWood",
+   "WoodDark"
+  ]
+ },
+ "Own_Desert_RockPile_01": {
+  "name": "Own_Desert_RockPile_01",
+  "tris": 1920,
+  "size_m": [
+   11.104,
+   5.407,
+   3.277
+  ],
+  "materials": [
+   "DuneRock"
+  ]
+ },
+ "Own_Desert_TrussSpan_01": {
+  "name": "Own_Desert_TrussSpan_01",
+  "tris": 1968,
+  "size_m": [
+   6.4,
+   75.0,
+   11.15
+  ],
+  "materials": [
+   "RustMetal",
+   "StoneDark",
+   "Stone",
+   "WoodDark"
+  ]
+ },
+ "Own_Desert_RailBay_01": {
+  "name": "Own_Desert_RailBay_01",
+  "tris": 216,
+  "size_m": [
+   3.4,
+   12.05,
+   0.63
+  ],
+  "materials": [
+   "RustMetal",
+   "WoodDark",
+   "Stone"
+  ]
+ },
+ "Own_Desert_RailPortal_01": {
+  "name": "Own_Desert_RailPortal_01",
+  "tris": 50291,
+  "size_m": [
+   49.951,
+   22.348,
+   19.364
+  ],
+  "materials": [
+   "RedRock",
+   "RedRockDark",
+   "RedRockPale",
+   "GateStone",
+   "WoodDark",
+   "RustMetal",
+   "Dark",
+   "Cream",
+   "Stone"
+  ]
+ },
+ "Own_Desert_RailTower_01": {
+  "name": "Own_Desert_RailTower_01",
+  "tris": 374,
+  "size_m": [
+   6.626,
+   5.1,
+   12.271
+  ],
+  "materials": [
+   "RustMetal",
+   "WoodDark",
+   "StoneDark",
+   "Wood"
+  ]
+ },
+ "Own_Desert_Hoodoo_01": {
+  "name": "Own_Desert_Hoodoo_01",
+  "tris": 4142,
+  "size_m": [
+   6.592,
+   5.965,
+   9.287
+  ],
+  "materials": [
+   "RedRock",
+   "RedRockDark",
+   "RedRockPale"
+  ]
+ },
+ "Own_Desert_Hoodoo_02": {
+  "name": "Own_Desert_Hoodoo_02",
+  "tris": 6128,
+  "size_m": [
+   6.55,
+   5.403,
+   13.323
+  ],
+  "materials": [
+   "RedRock",
+   "RedRockDark",
+   "RedRockPale"
+  ]
+ },
+ "Own_Desert_Hoodoo_03": {
+  "name": "Own_Desert_Hoodoo_03",
+  "tris": 3778,
+  "size_m": [
+   6.169,
+   5.539,
+   6.975
+  ],
+  "materials": [
+   "RedRock",
+   "RedRockDark",
+   "RedRockPale"
+  ]
+ },
+ "Own_Desert_ButteCap_01": {
+  "name": "Own_Desert_ButteCap_01",
+  "tris": 14000,
+  "size_m": [
+   67.862,
+   67.046,
+   18.505
+  ],
+  "materials": [
+   "RedRock",
+   "RedRockDark",
+   "DuneRock"
+  ]
+ },
+ "Own_Desert_ButteCap_02": {
+  "name": "Own_Desert_ButteCap_02",
+  "tris": 14000,
+  "size_m": [
+   82.053,
+   81.668,
+   21.794
+  ],
+  "materials": [
+   "RedRock",
+   "RedRockDark",
+   "DuneRock"
+  ]
+ },
+ "Own_Desert_ButteCap_03": {
+  "name": "Own_Desert_ButteCap_03",
+  "tris": 14000,
+  "size_m": [
+   57.801,
+   58.433,
+   15.385
+  ],
+  "materials": [
+   "RedRock",
+   "RedRockDark",
+   "DuneRock"
+  ]
+ },
+ "Own_Desert_Gate_01": {
+  "name": "Own_Desert_Gate_01",
+  "tris": 26000,
+  "size_m": [
+   19.694,
+   6.746,
+   8.789
+  ],
+  "materials": [
+   "GateStone",
+   "Sandstone",
+   "Strata"
+  ]
+ },
+ "Own_Desert_Yardang_01": {
+  "name": "Own_Desert_Yardang_01",
+  "tris": 10460,
+  "size_m": [
+   10.58,
+   14.88,
+   5.02
+  ],
+  "materials": [
+   "RedRock",
+   "RedRockDark",
+   "RedRockMaroon"
+  ]
+ },
+ "Own_Desert_Yardang_02": {
+  "name": "Own_Desert_Yardang_02",
+  "tris": 10520,
+  "size_m": [
+   14.95,
+   21.824,
+   7.506
+  ],
+  "materials": [
+   "RedRock",
+   "RedRockDark",
+   "RedRockMaroon"
+  ]
+ },
+ "Own_Desert_Yardang_03": {
+  "name": "Own_Desert_Yardang_03",
+  "tris": 10398,
+  "size_m": [
+   8.28,
+   9.92,
+   3.723
+  ],
+  "materials": [
+   "RedRock",
+   "RedRockDark",
+   "RedRockMaroon"
+  ]
+ },
+ "Own_Desert_RiverCobbles_01": {
+  "name": "Own_Desert_RiverCobbles_01",
+  "tris": 1120,
+  "size_m": [
+   4.605,
+   4.359,
+   0.845
+  ],
+  "materials": [
+   "Bone",
+   "Sandstone",
+   "Strata"
+  ]
+ },
+ "Own_Desert_RiverCobbles_02": {
+  "name": "Own_Desert_RiverCobbles_02",
+  "tris": 1760,
+  "size_m": [
+   7.471,
+   8.039,
+   0.9
+  ],
+  "materials": [
+   "Bone",
+   "Sandstone",
+   "Strata"
+  ]
+ },
+ "Own_Desert_Driftwood_01": {
+  "name": "Own_Desert_Driftwood_01",
+  "tris": 330,
+  "size_m": [
+   2.022,
+   4.733,
+   1.384
+  ],
+  "materials": [
+   "DeadWood"
+  ]
+ },
+ "Own_Desert_Driftwood_02": {
+  "name": "Own_Desert_Driftwood_02",
+  "tris": 330,
+  "size_m": [
+   2.18,
+   4.731,
+   1.421
+  ],
+  "materials": [
+   "DeadWood"
+  ]
+ },
+ "Own_Desert_Slap_SeePlank_01": {
+  "name": "Own_Desert_Slap_SeePlank_01",
+  "tris": 5104,
+  "size_m": [
+   5.606,
+   18.011,
+   0.97
+  ],
+  "materials": [
+   "PlankWood",
+   "RustMetal",
+   "WoodDark",
+   "Stripe"
+  ]
+ },
+ "Own_Desert_Slap_SeePier_01": {
+  "name": "Own_Desert_Slap_SeePier_01",
+  "tris": 2776,
+  "size_m": [
+   4.707,
+   4.479,
+   4.087
+  ],
+  "materials": [
+   "HeroRock",
+   "HeroRockDark",
+   "Hiero"
+  ]
+ },
+ "Own_Desert_Slap_SeePivot_01": {
+  "name": "Own_Desert_Slap_SeePivot_01",
+  "tris": 380,
+  "size_m": [
+   4.203,
+   3.003,
+   0.994
+  ],
+  "materials": [
+   "HeroRock",
+   "HeroRockDark",
+   "RustMetal"
+  ]
+ },
+ "Own_Desert_Slap_SwingLog_01": {
+  "name": "Own_Desert_Slap_SwingLog_01",
+  "tris": 7716,
+  "size_m": [
+   14.34,
+   1.699,
+   2.166
+  ],
+  "materials": [
+   "Bark",
+   "PlankWood",
+   "WoodDark",
+   "Rope",
+   "RustMetal"
+  ]
+ },
+ "Own_Desert_Slap_SwingRope_01": {
+  "name": "Own_Desert_Slap_SwingRope_01",
+  "tris": 1440,
+  "size_m": [
+   0.147,
+   0.144,
+   3.039
+  ],
+  "materials": [
+   "Rope"
+  ]
+ },
+ "Own_Desert_Slap_SwingBeam_01": {
+  "name": "Own_Desert_Slap_SwingBeam_01",
+  "tris": 708,
+  "size_m": [
+   18.576,
+   1.0,
+   1.288
+  ],
+  "materials": [
+   "PlankWood",
+   "WoodDark",
+   "RustMetal"
+  ]
+ },
+ "Own_Desert_Slap_LipSill_01": {
+  "name": "Own_Desert_Slap_LipSill_01",
+  "tris": 264,
+  "size_m": [
+   6.374,
+   1.43,
+   0.67
+  ],
+  "materials": [
+   "HeroRock",
+   "HeroRockDark"
+  ]
+ },
+ "Own_Desert_RiverKickerLip_01": {
+  "name": "Own_Desert_RiverKickerLip_01",
+  "tris": 1472,
+  "size_m": [
+   9.462,
+   3.006,
+   0.719
+  ],
+  "materials": [
+   "PlankWood",
+   "WoodDark",
+   "RustMetal",
+   "Stripe"
+  ]
+ },
+ "Own_Desert_Boulder_01": {
+  "name": "Own_Desert_Boulder_01",
+  "tris": 1100,
+  "size_m": [
+   1.94,
+   1.91,
+   0.91
+  ],
+  "materials": [
+   "RockAO"
+  ]
+ },
+ "Own_Desert_Pillar_01": {
+  "name": "Own_Desert_Pillar_01",
+  "tris": 1636,
+  "size_m": [
+   3.5,
+   2.249,
+   3.131
+  ],
+  "materials": [
+   "Stone",
+   "StoneDark"
+  ]
+ },
+ "Own_Desert_RuinArch_01": {
+  "name": "Own_Desert_RuinArch_01",
+  "tris": 4772,
+  "size_m": [
+   8.036,
+   2.921,
+   8.15
+  ],
+  "materials": [
+   "Stone",
+   "StoneDark"
+  ]
+ },
+ "Own_Desert_Obelisk_01": {
+  "name": "Own_Desert_Obelisk_01",
+  "tris": 5230,
+  "size_m": [
+   4.462,
+   4.452,
+   17.037
+  ],
+  "materials": [
+   "Strata",
+   "Sandstone"
+  ]
+ },
+ "Own_Desert_Boulder_02": {
+  "name": "Own_Desert_Boulder_02",
+  "tris": 1100,
+  "size_m": [
+   1.7,
+   1.49,
+   1.03
+  ],
+  "materials": [
+   "RockAO"
+  ]
+ },
+ "Own_Desert_Boulder_03": {
+  "name": "Own_Desert_Boulder_03",
+  "tris": 1100,
+  "size_m": [
+   2.42,
+   2.14,
+   0.6
+  ],
+  "materials": [
+   "RockAO"
+  ]
+ },
+ "Own_Desert_Boulder_04": {
+  "name": "Own_Desert_Boulder_04",
+  "tris": 1100,
+  "size_m": [
+   2.02,
+   2.43,
+   0.66
+  ],
+  "materials": [
+   "RockAO"
+  ]
+ },
+ "Own_Desert_Boulder_05": {
+  "name": "Own_Desert_Boulder_05",
+  "tris": 1100,
+  "size_m": [
+   1.34,
+   1.13,
+   1.28
+  ],
+  "materials": [
+   "RockAO"
+  ]
+ },
+ "Own_Desert_Boulder_06": {
+  "name": "Own_Desert_Boulder_06",
+  "tris": 1100,
+  "size_m": [
+   2.66,
+   2.85,
+   0.44
+  ],
+  "materials": [
+   "RockAO"
+  ]
+ },
+ "Own_Desert_Tent_01": {
+  "name": "Own_Desert_Tent_01",
+  "tris": 1284,
+  "size_m": [
+   7.955,
+   6.85,
+   2.784
+  ],
+  "materials": [
+   "Canvas",
+   "Wood",
+   "CanvasDark",
+   "Rug",
+   "Rope"
+  ]
+ },
+ "Own_Desert_Stall_01": {
+  "name": "Own_Desert_Stall_01",
+  "tris": 648,
+  "size_m": [
+   3.7,
+   2.6,
+   2.967
+  ],
+  "materials": [
+   "Cream",
+   "Wood",
+   "WoodDark",
+   "Stripe"
+  ]
+ },
+ "Own_Desert_Stall_02": {
+  "name": "Own_Desert_Stall_02",
+  "tris": 660,
+  "size_m": [
+   3.7,
+   2.6,
+   2.764
+  ],
+  "materials": [
+   "Cream",
+   "Wood",
+   "WoodDark",
+   "Stripe"
+  ]
+ },
+ "Own_Desert_Palm_01": {
+  "name": "Own_Desert_Palm_01",
+  "tris": 4946,
+  "size_m": [
+   7.331,
+   7.62,
+   9.852
+  ],
+  "materials": [
+   "Date",
+   "PalmTrunk",
+   "PalmLeaf"
+  ]
+ },
+ "Own_Desert_Palm_01_LOD1": {
+  "name": "Own_Desert_Palm_01_LOD1",
+  "tris": 782,
+  "size_m": [
+   7.027,
+   7.341,
+   9.685
+  ],
+  "materials": [
+   "Date",
+   "PalmTrunk",
+   "PalmLeaf"
+  ]
+ },
+ "Own_Desert_Palm_02": {
+  "name": "Own_Desert_Palm_02",
+  "tris": 3294,
+  "size_m": [
+   6.079,
+   6.225,
+   7.555
+  ],
+  "materials": [
+   "PalmLeaf",
+   "PalmTrunk"
+  ]
+ },
+ "Own_Desert_Palm_02_LOD1": {
+  "name": "Own_Desert_Palm_02_LOD1",
+  "tris": 592,
+  "size_m": [
+   6.124,
+   6.116,
+   7.558
+  ],
+  "materials": [
+   "PalmLeaf",
+   "PalmTrunk"
+  ]
+ },
+ "Own_Desert_PalmCluster_01": {
+  "name": "Own_Desert_PalmCluster_01",
+  "tris": 7468,
+  "size_m": [
+   8.825,
+   7.217,
+   9.759
+  ],
+  "materials": [
+   "PalmLeaf",
+   "PalmTrunk"
+  ]
+ },
+ "Own_Desert_PalmCluster_01_LOD1": {
+  "name": "Own_Desert_PalmCluster_01_LOD1",
+  "tris": 1500,
+  "size_m": [
+   8.626,
+   7.215,
+   9.766
+  ],
+  "materials": [
+   "PalmLeaf",
+   "PalmTrunk"
+  ]
+ },
+ "Own_Desert_Slap_Tarp_01": {
+  "name": "Own_Desert_Slap_Tarp_01",
+  "tris": 2624,
+  "size_m": [
+   5.747,
+   5.746,
+   1.22
+  ],
+  "materials": [
+   "Canvas",
+   "Rope",
+   "CanvasDark",
+   "HeroRockDark",
+   "Stripe",
+   "WoodDark"
+  ]
+ },
+ "Own_Desert_Saguaro_04": {
+  "name": "Own_Desert_Saguaro_04",
+  "tris": 1440,
+  "size_m": [
+   1.209,
+   1.041,
+   4.481
+  ],
+  "materials": [
+   "CactusSage",
+   "Spine"
+  ]
+ },
+ "Own_Desert_Saguaro_05": {
+  "name": "Own_Desert_Saguaro_05",
+  "tris": 5328,
+  "size_m": [
+   2.949,
+   4.774,
+   5.377
+  ],
+  "materials": [
+   "CactusSage",
+   "Spine"
+  ]
+ },
+ "Own_Desert_Slap_JumpDeck_01": {
+  "name": "Own_Desert_Slap_JumpDeck_01",
+  "tris": 612,
+  "size_m": [
+   6.3,
+   9.515,
+   6.717
+  ],
+  "materials": [
+   "Dark",
+   "HeroRock",
+   "StoneDark",
+   "HeroRockDark",
+   "PlankWood",
+   "WoodDark",
+   "Stripe",
+   "RustMetal"
+  ]
+ },
+ "Own_Desert_Kicker_Plank_C": {
+  "name": "Own_Desert_Kicker_Plank_C",
+  "tris": 2348,
+  "size_m": [
+   11.895,
+   14.01,
+   3.77
+  ],
+  "materials": [
+   "DuneRock",
+   "PlankWood",
+   "WoodDark",
+   "RustMetal",
+   "Stripe"
+  ]
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "note": "TODO: no desert_perf log exists yet. After a fresh desert player build run: python3 Tools/desert_perf.py (3 times, --log a/b/c) then python3 Tools/perf_gate.py --level desert --record --log a --log b --log c",
+ "level": "desert",
+ "runs": 3,
+ "session": {
+  "label": "final builds 5dfa2ba4 2026-12-19",
+  "host": "Mac-mini.localdomain",
+  "git": "f75c90d7",
+  "time": "2026-12-19 12:02"
+ },
+ "counters": {
+  "dl1_canyon_dense": {
+   "tris": 3463339,
+   "draws": 2265,
+   "batches": 2060,
+   "setPass": 94
+  },
+  "dl2_dunes_dense": {
+   "tris": 3562872,
+   "draws": 3887,
+   "batches": 3568,
+   "setPass": 100
+  },
+  "dl3_pyramid_precinct": {
+   "tris": 1485497,
+   "draws": 433,
+   "batches": 421,
+   "setPass": 63
+  },
+  "dl4_far_horizon": {
+   "tris": 3357674,
+   "draws": 4098,
+   "batches": 3593,
+   "setPass": 96
+  }
+ },
+ "poses": {
+  "dl1_canyon_dense": 18.7,
+  "dl2_dunes_dense": 20.1,
+  "dl3_pyramid_precinct": 14.6,
+  "dl4_far_horizon": 21.7
+ }
+}

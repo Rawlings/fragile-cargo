@@ -1,0 +1,14 @@
+{
+  "name": "FragileCargo.FieldBuilding",
+  "rootNamespace": "FragileCargo.FieldBuilding",
+  "references": ["FragileCargo.Core"],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

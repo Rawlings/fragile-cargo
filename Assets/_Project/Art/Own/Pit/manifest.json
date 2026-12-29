@@ -1,0 +1,255 @@
+{
+ "Own_Prop_CribDeck_01": {
+  "name": "Own_Prop_CribDeck_01",
+  "tris": 2444,
+  "size_m": [
+   11.2,
+   3.051,
+   2.397
+  ],
+  "materials": [
+   "VC_LogBark",
+   "VC_WoodDark",
+   "VC_WoodGrey",
+   "VC_Wood",
+   "VC_WoodEnd",
+   "VC_Rope"
+  ]
+ },
+ "Own_Prop_CribDeck_02": {
+  "name": "Own_Prop_CribDeck_02",
+  "tris": 2068,
+  "size_m": [
+   11.2,
+   3.005,
+   2.517
+  ],
+  "materials": [
+   "VC_LogBark",
+   "VC_WoodDark",
+   "VC_Wood",
+   "VC_WoodGrey",
+   "VC_WoodEnd",
+   "VC_Rope"
+  ]
+ },
+ "Own_Prop_CribDeck_03": {
+  "name": "Own_Prop_CribDeck_03",
+  "tris": 1904,
+  "size_m": [
+   11.2,
+   3.131,
+   2.397
+  ],
+  "materials": [
+   "VC_LogBark",
+   "VC_WoodDark",
+   "VC_WoodGrey",
+   "VC_Wood",
+   "VC_WoodEnd",
+   "VC_Rock",
+   "VC_Rope"
+  ]
+ },
+ "Own_Prop_CribDeckPlain_01": {
+  "name": "Own_Prop_CribDeckPlain_01",
+  "tris": 888,
+  "size_m": [
+   11.2,
+   3.0,
+   0.74
+  ],
+  "materials": [
+   "VC_WoodDark",
+   "VC_WoodGrey",
+   "VC_Wood"
+  ]
+ },
+ "Own_Prop_CribDeckPlain_02": {
+  "name": "Own_Prop_CribDeckPlain_02",
+  "tris": 984,
+  "size_m": [
+   11.2,
+   3.0,
+   0.767
+  ],
+  "materials": [
+   "VC_WoodDark",
+   "VC_Wood",
+   "VC_WoodGrey"
+  ]
+ },
+ "Own_Prop_CribCheek_01": {
+  "name": "Own_Prop_CribCheek_01",
+  "tris": 1568,
+  "size_m": [
+   4.869,
+   3.0,
+   2.381
+  ],
+  "materials": [
+   "VC_LogBark",
+   "VC_EarthFill",
+   "VC_Rock",
+   "VC_WoodEnd",
+   "VC_Rope"
+  ]
+ },
+ "Own_Prop_CribCheek_02": {
+  "name": "Own_Prop_CribCheek_02",
+  "tris": 1324,
+  "size_m": [
+   5.088,
+   3.0,
+   2.35
+  ],
+  "materials": [
+   "VC_LogBark",
+   "VC_EarthFill",
+   "VC_Rock",
+   "VC_WoodEnd",
+   "VC_Rope"
+  ]
+ },
+ "Own_Prop_CribWall_01": {
+  "name": "Own_Prop_CribWall_01",
+  "tris": 3444,
+  "size_m": [
+   4.867,
+   7.9,
+   2.4
+  ],
+  "materials": [
+   "VC_LogBark",
+   "VC_EarthFill",
+   "VC_Rock",
+   "VC_WoodEnd",
+   "VC_Rope"
+  ]
+ },
+ "Own_Prop_CribWall_02": {
+  "name": "Own_Prop_CribWall_02",
+  "tris": 2876,
+  "size_m": [
+   4.827,
+   7.9,
+   2.517
+  ],
+  "materials": [
+   "VC_LogBark",
+   "VC_EarthFill",
+   "VC_Rock",
+   "VC_WoodEnd",
+   "VC_Wood",
+   "VC_WoodGrey",
+   "VC_WoodDark",
+   "VC_Rope"
+  ]
+ },
+ "Own_Prop_CribWall_03": {
+  "name": "Own_Prop_CribWall_03",
+  "tris": 3084,
+  "size_m": [
+   5.111,
+   7.925,
+   2.412
+  ],
+  "materials": [
+   "VC_LogBark",
+   "VC_EarthFill",
+   "VC_Rock",
+   "VC_WoodEnd",
+   "VC_Rope"
+  ]
+ },
+ "Own_Prop_CribRamp_01": {
+  "name": "Own_Prop_CribRamp_01",
+  "tris": 4360,
+  "size_m": [
+   11.266,
+   8.2,
+   2.41
+  ],
+  "materials": [
+   "VC_LogBark",
+   "VC_WoodDark",
+   "VC_WoodGrey",
+   "VC_Wood",
+   "VC_WoodEnd",
+   "VC_Rope"
+  ]
+ },
+ "Own_Prop_CribRamp_02": {
+  "name": "Own_Prop_CribRamp_02",
+  "tris": 3756,
+  "size_m": [
+   11.245,
+   8.2,
+   2.53
+  ],
+  "materials": [
+   "VC_LogBark",
+   "VC_WoodDark",
+   "VC_Wood",
+   "VC_WoodGrey",
+   "VC_WoodEnd",
+   "VC_Rope"
+  ]
+ },
+ "Own_Prop_CribClimb_01": {
+  "name": "Own_Prop_CribClimb_01",
+  "tris": 1284,
+  "size_m": [
+   11.2,
+   4.4,
+   0.78
+  ],
+  "materials": [
+   "VC_WoodDark",
+   "VC_WoodGrey",
+   "VC_Wood"
+  ]
+ },
+ "Own_Prop_CribClimb_02": {
+  "name": "Own_Prop_CribClimb_02",
+  "tris": 1296,
+  "size_m": [
+   11.2,
+   4.4,
+   0.78
+  ],
+  "materials": [
+   "VC_WoodDark",
+   "VC_WoodGrey",
+   "VC_Wood"
+  ]
+ },
+ "Own_Prop_PitBand": {
+  "name": "Own_Prop_PitBand",
+  "tris": 60,
+  "size_m": [
+   1.388,
+   1.184,
+   0.07
+  ],
+  "materials": [
+   "VC_WoodGrey",
+   "VC_PaintOchre"
+  ]
+ },
+ "Own_Prop_PitPost": {
+  "name": "Own_Prop_PitPost",
+  "tris": 444,
+  "size_m": [
+   0.235,
+   0.235,
+   2.6
+  ],
+  "materials": [
+   "VC_PaintOchre",
+   "VC_WoodGrey",
+   "VC_Rope",
+   "VC_Rust"
+  ]
+ }
+}

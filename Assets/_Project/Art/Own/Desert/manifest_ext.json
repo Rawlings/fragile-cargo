@@ -1,0 +1,30 @@
+{
+ "Own_Desert_Obelisk_01": {
+  "name": "Own_Desert_Obelisk_01",
+  "tris": 162,
+  "size_m": [
+   4.4,
+   4.4,
+   17.0
+  ],
+  "materials": [
+   "Strata",
+   "Sandstone"
+  ]
+ },
+ "Own_Desert_Wagon_01": {
+  "name": "Own_Desert_Wagon_01",
+  "tris": 1856,
+  "size_m": [
+   12.243,
+   6.446,
+   4.55
+  ],
+  "materials": [
+   "Wood",
+   "WoodDark",
+   "Burlap",
+   "Rust"
+  ]
+ }
+}

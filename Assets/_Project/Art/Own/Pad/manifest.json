@@ -1,0 +1,22 @@
+{
+ "Own_Prop_DeliveryPad": {
+  "name": "Own_Prop_DeliveryPad",
+  "tris": 8128,
+  "size_m": [
+   12.762,
+   10.843,
+   1.478
+  ],
+  "materials": [
+   "Dark",
+   "DeadWood",
+   "Wood",
+   "WoodDark",
+   "Rock",
+   "Moss",
+   "Cream",
+   "Rope",
+   "Metal"
+  ]
+ }
+}

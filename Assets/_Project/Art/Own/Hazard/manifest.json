@@ -1,0 +1,32 @@
+{
+ "Own_Prop_HazardPost": {
+  "name": "Own_Prop_HazardPost",
+  "tris": 492,
+  "size_m": [
+   0.3,
+   0.3,
+   3.0
+  ],
+  "materials": [
+   "VC_HazStripeY",
+   "VC_HazStripeK",
+   "VC_Rust",
+   "VC_WoodGrey"
+  ]
+ },
+ "Own_Prop_HazardBand": {
+  "name": "Own_Prop_HazardBand",
+  "tris": 464,
+  "size_m": [
+   1.4,
+   1.2,
+   0.08
+  ],
+  "materials": [
+   "VC_HazStripeY",
+   "VC_HazStripeK",
+   "VC_Rust",
+   "VC_WoodGrey"
+  ]
+ }
+}

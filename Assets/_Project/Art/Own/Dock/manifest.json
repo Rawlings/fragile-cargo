@@ -1,0 +1,73 @@
+{
+ "Own_Prop_Piling": {
+  "name": "Own_Prop_Piling",
+  "tris": 268,
+  "size_m": [
+   0.378,
+   0.36,
+   3.288
+  ],
+  "materials": [
+   "Moss",
+   "Wood",
+   "Rust",
+   "WoodDark"
+  ]
+ },
+ "Own_Prop_Bollard": {
+  "name": "Own_Prop_Bollard",
+  "tris": 424,
+  "size_m": [
+   0.52,
+   0.52,
+   0.62
+  ],
+  "materials": [
+   "Rust",
+   "WoodDark",
+   "Rope"
+  ]
+ },
+ "Own_Prop_Cleat": {
+  "name": "Own_Prop_Cleat",
+  "tris": 688,
+  "size_m": [
+   0.441,
+   0.14,
+   0.136
+  ],
+  "materials": [
+   "Rust",
+   "Metal"
+  ]
+ },
+ "Own_Prop_Plank": {
+  "name": "Own_Prop_Plank",
+  "tris": 290,
+  "size_m": [
+   2.4,
+   0.24,
+   0.05
+  ],
+  "materials": [
+   "Wood",
+   "Dark",
+   "WoodDark"
+  ]
+ },
+ "Own_Prop_Plank_Deck": {
+  "name": "Own_Prop_Plank_Deck",
+  "tris": 1648,
+  "size_m": [
+   3.788,
+   6.025,
+   0.215
+  ],
+  "materials": [
+   "WoodDark",
+   "Wood",
+   "Metal",
+   "Dark"
+  ]
+ }
+}

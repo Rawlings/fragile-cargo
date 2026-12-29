@@ -1,0 +1,87 @@
+{
+ "Own_Desert_Colossus_01": {
+  "name": "Own_Desert_Colossus_01",
+  "tris": 27688,
+  "size_m": [
+   26.156,
+   29.319,
+   26.4
+  ],
+  "materials": [
+   "Strata",
+   "Sandstone",
+   "Dark"
+  ],
+  "min": [
+   -9.924,
+   -17.744,
+   0.0
+  ],
+  "max": [
+   16.232,
+   11.575,
+   26.4
+  ]
+ },
+ "Own_Desert_Colossus_Head_01": {
+  "name": "Own_Desert_Colossus_Head_01",
+  "tris": 17178,
+  "size_m": [
+   14.411,
+   8.268,
+   16.237
+  ],
+  "materials": [
+   "Strata",
+   "Sandstone",
+   "Dark"
+  ],
+  "min": [
+   -7.232,
+   -3.046,
+   16.526
+  ],
+  "max": [
+   7.179,
+   5.222,
+   32.763
+  ]
+ },
+ "Own_Desert_Colossus_Sand_01": {
+  "name": "Own_Desert_Colossus_Sand_01",
+  "tris": 1100,
+  "size_m": [
+   48.507,
+   47.095,
+   5.1
+  ],
+  "materials": [
+   "DuneRock"
+  ],
+  "min": [
+   -23.506,
+   -25.314,
+   1.969
+  ],
+  "max": [
+   25.001,
+   21.78,
+   7.069
+  ]
+ },
+ "_placement": {
+  "ground_z": 3.0,
+  "sink_m": 3.0,
+  "footprint_m": 12.0,
+  "sand_radius_m": 25.31,
+  "total_tris_statue": 44866,
+  "statue_height_m": 32.76,
+  "statue_width_m": 26.16,
+  "statue_depth_m": 29.32,
+  "origin_shift_m": [
+   0.0,
+   -1.0,
+   -0.069
+  ]
+ }
+}

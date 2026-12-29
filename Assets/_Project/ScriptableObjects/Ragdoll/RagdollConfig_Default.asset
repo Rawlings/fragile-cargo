@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 261d4fbaa603b437f9007ae835a2213e, type: 3}
+  m_Name: RagdollConfig_Default
+  m_EditorClassIdentifier: FragileCargo.Networking::FragileCargo.Networking.RagdollConfig
+  HitSpeed: 5
+  HitMinMass: 150
+  FallHeight: 3
+  JerkAccel: 18
+  FlopHop: 3.5
+  FlopUp: 3
+  StunTime: 2
+  MaxStunTime: 6
+  SettleSpeed: 1
+  Cooldown: 1.5
+  GetUpBlend: 0.45
+  ImpulseMultiplier: 1
+  MaxImpulse: 18
+  HitUpBias: 3
+  Spin: 6
+  TotalMass: 55
+  LimbDrag: 0.15
+  LimbAngularDrag: 0.6
+  Friction: 0.8
+  Bounciness: 0.2
+  BoingPer10: 0.5
+  RemoteSnapDistance: 2.5

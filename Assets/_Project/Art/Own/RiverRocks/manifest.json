@@ -1,0 +1,74 @@
+{
+ "Own_Env_RiverRock_01": {
+  "name": "Own_Env_RiverRock_01",
+  "tris": 1280,
+  "size_m": [
+   2.01,
+   1.739,
+   1.002
+  ],
+  "materials": [
+   "RiverRock"
+  ]
+ },
+ "Own_Env_RiverRock_02": {
+  "name": "Own_Env_RiverRock_02",
+  "tris": 1280,
+  "size_m": [
+   1.131,
+   0.922,
+   1.3
+  ],
+  "materials": [
+   "RiverRock"
+  ]
+ },
+ "Own_Env_RiverRock_03": {
+  "name": "Own_Env_RiverRock_03",
+  "tris": 1280,
+  "size_m": [
+   2.498,
+   1.719,
+   0.562
+  ],
+  "materials": [
+   "RiverRock"
+  ]
+ },
+ "Own_Env_RiverRock_04": {
+  "name": "Own_Env_RiverRock_04",
+  "tris": 1600,
+  "size_m": [
+   2.369,
+   1.687,
+   1.174
+  ],
+  "materials": [
+   "RiverRock"
+  ]
+ },
+ "Own_Env_RiverRock_05": {
+  "name": "Own_Env_RiverRock_05",
+  "tris": 1920,
+  "size_m": [
+   2.256,
+   1.962,
+   1.022
+  ],
+  "materials": [
+   "RiverRock"
+  ]
+ },
+ "Own_Env_RiverRock_06": {
+  "name": "Own_Env_RiverRock_06",
+  "tris": 1600,
+  "size_m": [
+   1.802,
+   1.7,
+   1.349
+  ],
+  "materials": [
+   "RiverRock"
+  ]
+ }
+}

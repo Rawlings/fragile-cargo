@@ -1,0 +1,50 @@
+{
+ "Own_Bridge_C1": {
+  "name": "Own_Bridge_C1",
+  "tris": 13344,
+  "size_m": [
+   8.189,
+   42.92,
+   13.087
+  ],
+  "materials": [
+   "Plank",
+   "Log",
+   "Iron",
+   "Splinter",
+   "Rope"
+  ]
+ },
+ "Own_Bridge_C2": {
+  "name": "Own_Bridge_C2",
+  "tris": 7048,
+  "size_m": [
+   7.145,
+   22.4,
+   5.509
+  ],
+  "materials": [
+   "Plank",
+   "Log",
+   "Iron",
+   "Splinter",
+   "Rope"
+  ]
+ },
+ "Own_Bridge_C3": {
+  "name": "Own_Bridge_C3",
+  "tris": 11372,
+  "size_m": [
+   7.108,
+   22.4,
+   8.397
+  ],
+  "materials": [
+   "Plank",
+   "Log",
+   "Iron",
+   "Splinter",
+   "Rope"
+  ]
+ }
+}

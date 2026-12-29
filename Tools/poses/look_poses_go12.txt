@@ -1,0 +1,13 @@
+# the 12-pose tour go.py runs (fits its 60 s budget); the full set is look_poses_amazon.txt (36 poses, ~70 s)
+t01_basecamp 913.2 33.4 1406.3 235 12   # the real spawn view: player 3.6 m behind-left of the trailer, looking along the track (rig at 900,1400 yaw 235)
+t03_track_start 846 38 1364 215 6
+t04_ridge_view 700 125 940 160 12
+t05_gorge_bridge crossing0 22 3.0 0 8
+t06_village 495 70 650 190 16
+t07_creek 185 30 525 175 10
+t08_sawmill 400 62 195 190 8
+t09_river_camp -380 36 55 150 8
+t10_harbour 0 12 -30 180 12
+t11_overview 760 260 1460 205 30
+c02_logjam_car arc2730 -12 2.2 0 6
+c05_slalom_car arc3470 -6 2.2 0 6

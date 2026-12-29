@@ -1,0 +1,16 @@
+# bus hero stills in the CAR frame (works while the bus drives): FC_DEV_ARGS="-autodrive -tourseat -seatlineup" python3 Tools/dev.py --serve; python3 Tools/dev.py tour --poses Tools/poses/look_poses_hero.txt --out Logs/hero
+# car frame: right up fwd yawRel pitch (metres, ground-up). yawRel 90 looks along +x from the left side
+h_side car -9.5 2.2 0.2 90 4
+h_front34 car -5.5 2.0 9.0 150 6
+h_rear34 car 5.5 2.6 -9.0 325 8
+h_front_low car 1.5 0.7 9.0 190 -2
+h_side_low car -8 0.8 0.5 90 1
+h_top car -3 7.5 -3 55 40
+zz_pad1 car -9.5 2.2 0.2 90 4
+zz_pad2 car -9.5 2.2 0.2 90 4
+zz_pad3 car -9.5 2.2 0.2 90 4
+zz_pad4 car -9.5 2.2 0.2 90 4
+zz_pad5 car -9.5 2.2 0.2 90 4
+zz_pad6 car -9.5 2.2 0.2 90 4
+zz_pad7 car -9.5 2.2 0.2 90 4
+zz_pad8 car -9.5 2.2 0.2 90 4

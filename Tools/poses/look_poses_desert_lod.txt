@@ -1,0 +1,5 @@
+# desert LOD probe poses: name x y z yaw pitch (Tools/tour.py format; run with Tools/desert_perf.py on the Builds/GameDesert player)
+dl1_canyon_dense 400 64 -600 242 5
+dl2_dunes_dense -300 68 470 118 6
+dl3_pyramid_precinct -690 10 590 298 8
+dl4_far_horizon -300 84 470 80 1

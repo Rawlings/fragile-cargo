@@ -1,0 +1,45 @@
+t01_basecamp full 23.8 24.2 23.2 7.8
+t02_basecamp_wide full 25.4 26.0 24.6 8.0
+t03_track_start full 22.1 22.7 21.3 8.0
+t04_ridge_view full 17.6 18.3 17.1 5.1
+t05_gorge_bridge full 16.1 16.8 15.6 5.2
+t05b_gorge_bridge_high full 19.2 19.6 18.7 5.9
+t06_village full 21.6 22.0 20.9 7.8
+t07_creek full 27.0 27.7 26.2 10.1
+t08_sawmill full 21.0 21.6 20.4 7.4
+t09_river_camp full 23.6 24.1 23.0 8.5
+t10_harbour full 23.5 24.3 22.7 7.3
+t11_overview full 12.6 13.3 11.8 3.3
+c01_logjam_approach full 26.2 26.8 25.3 10.1
+c02_logjam_car full 20.1 20.9 19.3 8.5
+c03_logjam_side full 22.6 23.2 21.5 8.2
+c04_slalom_approach full 28.4 29.0 27.8 10.8
+c05_slalom_car full 27.2 27.7 26.1 10.4
+c06_slalom_side full 28.2 28.9 27.1 10.0
+t01b_hint_ahead full 21.0 21.5 20.3 6.9
+t01c_ridge_tower full 20.4 21.0 19.8 6.9
+t01d_early_hop_far full 21.5 25.1 18.9 7.8
+t01e_early_hop_near full 20.4 21.1 19.3 6.1
+t01f_gantry_from_camp full 20.0 20.4 19.6 6.3
+t01g_ridge_tower_near full 15.8 18.3 14.0 6.6
+t01h_ridge_tower_above_canopy full 15.5 16.3 14.8 4.8
+[PERF] t01_basecamp counters: tris=3412350 draws=2126 batches=1203 setPass=230
+[PERF] t02_basecamp_wide counters: tris=8031285 draws=5069 batches=3006 setPass=487
+[PERF] t03_track_start counters: tris=3274220 draws=1902 batches=1079 setPass=300
+[PERF] t04_ridge_view counters: tris=2000415 draws=938 batches=553 setPass=150
+[PERF] t05_gorge_bridge counters: tris=2046388 draws=695 batches=684 setPass=174
+[PERF] t05b_gorge_bridge_high counters: tris=2101331 draws=784 batches=773 setPass=221
+[PERF] t06_village counters: tris=3075676 draws=2868 batches=1278 setPass=237
+[PERF] t07_creek counters: tris=4046127 draws=2440 batches=1562 setPass=360
+[PERF] t08_sawmill counters: tris=2787114 draws=1865 batches=1239 setPass=215
+[PERF] t09_river_camp counters: tris=3097661 draws=1918 batches=1486 setPass=275
+[PERF] t10_harbour counters: tris=6658618 draws=3654 batches=2650 setPass=437
+[PERF] t11_overview counters: tris=1936537 draws=1208 batches=382 setPass=52
+[PERF] c01_logjam_approach counters: tris=4089346 draws=1937 batches=1249 setPass=341
+[PERF] c02_logjam_car counters: tris=7832948 draws=3876 batches=2599 setPass=508
+[PERF] c03_logjam_side counters: tris=3453937 draws=1108 batches=906 setPass=315
+[PERF] c04_slalom_approach counters: tris=4556814 draws=3852 batches=1889 setPass=331
+[PERF] c05_slalom_car counters: tris=4281259 draws=3632 batches=1958 setPass=334
+[PERF] c06_slalom_side counters: tris=3875446 draws=2703 batches=1695 setPass=309
+[PERF] t01b_hint_ahead counters: tris=3212615 draws=1910 batches=1071 setPass=206
+[PERF] t01c_ridge_tower counters: tris=3348934 draws=1874 batches=1058 setPass=209

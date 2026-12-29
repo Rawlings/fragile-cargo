@@ -1,0 +1,94 @@
+{
+ "Own_Prop_Warehouse_01": {
+  "name": "Own_Prop_Warehouse_01",
+  "tris": 5704,
+  "size_m": [
+   19.5,
+   13.893,
+   11.525
+  ],
+  "materials": [
+   "RedPaint",
+   "Rock",
+   "WoodDark",
+   "Cream",
+   "Wood",
+   "DeadWood",
+   "WoodEnd",
+   "Rust",
+   "Dark",
+   "Orange",
+   "Lamp"
+  ]
+ },
+ "Own_Prop_Crane_01": {
+  "name": "Own_Prop_Crane_01",
+  "tris": 2616,
+  "size_m": [
+   5.5,
+   18.874,
+   15.55
+  ],
+  "materials": [
+   "Rock",
+   "Metal",
+   "Orange",
+   "Cream",
+   "Lamp",
+   "RedPaint",
+   "Rust",
+   "Rope",
+   "Dark",
+   "Wood",
+   "WoodDark"
+  ]
+ },
+ "Own_Prop_Containers_01": {
+  "name": "Own_Prop_Containers_01",
+  "tris": 2400,
+  "size_m": [
+   12.53,
+   6.0,
+   5.4
+  ],
+  "materials": [
+   "Metal",
+   "RedPaint",
+   "Dark",
+   "Olive",
+   "Orange",
+   "Cream",
+   "WoodDark"
+  ]
+ },
+ "Own_Prop_Pier_01": {
+  "name": "Own_Prop_Pier_01",
+  "tris": 8028,
+  "size_m": [
+   4.7,
+   16.4,
+   6.84
+  ],
+  "materials": [
+   "WoodDark",
+   "WoodEnd",
+   "Wood",
+   "Rope",
+   "Metal",
+   "Lamp",
+   "Dark"
+  ]
+ },
+ "Own_Prop_SmokePlume_01": {
+  "name": "Own_Prop_SmokePlume_01",
+  "tris": 640,
+  "size_m": [
+   9.283,
+   5.407,
+   12.32
+  ],
+  "materials": [
+   "Rock"
+  ]
+ }
+}

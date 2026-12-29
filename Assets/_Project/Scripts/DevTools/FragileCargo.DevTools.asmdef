@@ -1,0 +1,26 @@
+{
+  "name": "FragileCargo.DevTools",
+  "rootNamespace": "FragileCargo",
+  "references": [
+    "FragileCargo.Core",
+    "FragileCargo.VehiclePhysics",
+    "FragileCargo.CargoSystem",
+    "FragileCargo.FieldBuilding",
+    "FragileCargo.Networking",
+    "FragileCargo.Art",
+    "FragileCargo.UI",
+    "FragileCargo.Game",
+    "FishNet.Runtime",
+    "Unity.InputSystem",
+    "Unity.RenderPipelines.Universal.Runtime"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
